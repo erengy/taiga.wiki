@@ -1,0 +1,42 @@
+### Desktop clients
+
+Name | Status | Developer | Open source | Platform
+-----|--------|-----------|-------------|---------
+[AniChou](http://myanimelist.net/clubs.php?cid=10642) | Stalled *(since 2009-04-25)* | [evilsage4](http://myanimelist.net/profile/evilsage4), [Necrotex](http://myanimelist.net/profile/Necrotex), [skriticos](http://myanimelist.net/profile/skriticos), [Wile](http://myanimelist.net/profile/Wile) | [Yes](http://github.com/skriticos/ac) | Linux
+[Beholder](http://myanimelist.net/clubs.php?cid=34644) | Stalled *(since 2013-08-06)* | [lainverse](http://myanimelist.net/profile/lainverse) | [Yes](http://launchpad.net/beholder) | Linux
+[iMAL](http://myanimelist.net/clubs.php?cid=9666) | Stalled *(since 2009-09-12)* | [pigoz](http://myanimelist.net/profile/pigoz) | [Yes](http://github.com/pigoz/imal) | Mac
+[Linux MAL Updater](http://myanimelist.net/clubs.php?cid=5693) | Stalled *(since 2009-03-18)* | [smileaf](http://myanimelist.net/profile/smileaf) | [Yes](http://fureloka.com/files/malu/malu-linux-0.6.3.tar.bz2) | Linux
+[MAL Client OS X](http://myanimelist.net/clubs.php?cid=16059) | Stalled *(since 2010-05-31)* | [chikorita157](http://myanimelist.net/profile/chikorita157) | [Yes](http://github.com/chikorita157/MAL-Client-OS-X) | Mac
+[MAL Updater](http://myanimelist.net/clubs.php?cid=907) | Active | [Kotori](http://myanimelist.net/profile/Kotori) | No | Windows
+[MAL Updater OS X](http://myanimelist.net/clubs.php?cid=8948) | Stalled *(since 2012-07-30)* | [chikorita157](http://myanimelist.net/profile/chikorita157) | [Yes](http://github.com/chikorita157/malupdaterosx-cocoa) | Mac
+[MALDeck](http://myanimelist.net/clubs.php?cid=33305) | Stalled *(since 2013-01-01)* | [MALDeck](http://myanimelist.net/profile/MALDeck) | No | Mac, Windows
+[Taiga](http://myanimelist.net/clubs.php?cid=21400) | Active | [erengy](http://myanimelist.net/profile/erengy) | [Yes](http://github.com/erengy/taiga) | Windows
+[wMAL](http://myanimelist.net/clubs.php?cid=35473) | Active | [z411](http://myanimelist.net/profile/z411) | [Yes](http://github.com/z411/wmal-python) | Linux
+
+### Mobile clients
+
+Name | Platform
+-----|---------
+[AniList](http://myanimelist.net/forum/?topicid=690809) | iOS
+[Atarashii!](http://myanimelist.net/forum/?topicid=427643) | Android
+[iMAL](http://myanimelist.net/forum/?topicid=517387) | iOS
+[MAL for Android](http://myanimelist.net/forum/?topicid=252107) | Android
+[MALO](http://play.google.com/store/apps/details?id=com.malo.activity) | Android
+[Momo MAL Client](http://play.google.com/store/apps/details?id=net.momo.mal) | Android
+[My Anime List](http://www.windowsphone.com/en-us/store/app/my-anime-list/d69e1c47-1af9-4021-8745-358ebfc277ae) | Windows Phone
+[MyAnimeList Client](http://play.google.com/store/apps/details?id=com.bakateam.malclient) | Android
+[Pocket-MAL](http://myanimelist.net/forum/?topicid=254715) | iOS
+[Sugoi for MyAnimeList](http://myanimelist.net/forum/?topicid=479599) | iOS
+
+### Web services
+
+Name | Developer
+-----|----------
+[Anime Recommendation Finder](http://myanimelist.net/clubs.php?cid=33431) | [LordHighCaptain](http://myanimelist.net/profile/LordHighCaptain)
+[AnimeAdvice.me](http://animeadvice.me) | [overmes](http://myanimelist.net/profile/overmes)
+[AnimeCF](http://animecf.com) | [jcp](http://myanimelist.net/profile/jcp)
+[hinatachan](http://hinata.taigaforum.com) | ?
+[MALgraph](http://myanimelist.net/clubs.php?cid=30017) | [fri](http://myanimelist.net/profile/fri), [rr](http://myanimelist.net/profile/rr-)
+[MyAnimeGraph](http://myanimegraph.k.vu) | [packet](http://myanimelist.net/profile/packet)
+[MyAnimeList Unofficial API](http://myanimelist.net/clubs.php?cid=14973) | [chuyeow](http://myanimelist.net/profile/chuyeow)
+[Suggest Me Anime!](http://sma.keyanifans.com/v3/) | [are595](http://myanimelist.net/profile/are595)
