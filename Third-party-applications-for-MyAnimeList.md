@@ -4,6 +4,7 @@ Name | Status | Developer | Open source | Platform
 -----|--------|-----------|-------------|---------
 [AniChou](http://myanimelist.net/clubs.php?cid=10642) | Stalled *(since 2009-04-25)* | [evilsage4](http://myanimelist.net/profile/evilsage4), [Necrotex](http://myanimelist.net/profile/Necrotex), [skriticos](http://myanimelist.net/profile/skriticos), [Wile](http://myanimelist.net/profile/Wile) | [Yes](http://github.com/skriticos/ac) | Linux
 [Beholder](http://myanimelist.net/clubs.php?cid=34644) | Stalled *(since 2013-08-06)* | [lainverse](http://myanimelist.net/profile/lainverse) | [Yes](http://launchpad.net/beholder) | Linux
+[HAPU](http://myanimelist.net/clubs.php?cid=37723) | Active | [inket](http://myanimelist.net/profile/inket) | No | Mac
 [iMAL](http://myanimelist.net/clubs.php?cid=9666) | Stalled *(since 2009-09-12)* | [pigoz](http://myanimelist.net/profile/pigoz) | [Yes](http://github.com/pigoz/imal) | Mac
 [Linux MAL Updater](http://myanimelist.net/clubs.php?cid=5693) | Stalled *(since 2009-03-18)* | [smileaf](http://myanimelist.net/profile/smileaf) | [Yes](http://fureloka.com/files/malu/malu-linux-0.6.3.tar.bz2) | Linux
 [MAL Client OS X](http://myanimelist.net/clubs.php?cid=16059) | Stalled *(since 2010-05-31)* | [chikorita157](http://myanimelist.net/profile/chikorita157) | [Yes](http://github.com/chikorita157/MAL-Client-OS-X) | Mac
@@ -12,6 +13,7 @@ Name | Status | Developer | Open source | Platform
 [MALDeck](http://myanimelist.net/clubs.php?cid=33305) | Stalled *(since 2013-01-01)* | [MALDeck](http://myanimelist.net/profile/MALDeck) | No | Mac, Windows
 [Taiga](http://myanimelist.net/clubs.php?cid=21400) | Active | [erengy](http://myanimelist.net/profile/erengy) | [Yes](http://github.com/erengy/taiga) | Windows
 [wMAL](http://myanimelist.net/clubs.php?cid=35473) | Active | [z411](http://myanimelist.net/profile/z411) | [Yes](http://github.com/z411/wmal-python) | Linux
+[Zenbu](http://forums.hummingbird.me/t/zenbu-development-log-info-updated-in-development/1583) | Active | [Ippytraxx](http://myanimelist.net/profile/Ippytraxx) | [Yes](http://bitbucket.org/Ippytraxx/zenbu/) | Linux, Windows
 
 ### Mobile clients
 
