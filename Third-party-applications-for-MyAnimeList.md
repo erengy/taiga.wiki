@@ -17,18 +17,19 @@ Name | Status | Developer | Open source | Platform
 
 ### Mobile clients
 
-Name | Platform
------|---------
-[AniList](http://myanimelist.net/forum/?topicid=690809) | iOS
-[Atarashii!](http://myanimelist.net/forum/?topicid=427643) | Android
-[iMAL](http://myanimelist.net/forum/?topicid=517387) | iOS
-[MAL for Android](http://myanimelist.net/forum/?topicid=252107) | Android
-[MALO](http://play.google.com/store/apps/details?id=com.malo.activity) | Android
-[Momo MAL Client](http://play.google.com/store/apps/details?id=net.momo.mal) | Android
-[My Anime List](http://www.windowsphone.com/en-us/store/app/my-anime-list/d69e1c47-1af9-4021-8745-358ebfc277ae) | Windows Phone
-[MyAnimeList Client](http://play.google.com/store/apps/details?id=com.bakateam.malclient) | Android
-[Pocket-MAL](http://myanimelist.net/forum/?topicid=254715) | iOS
-[Sugoi for MyAnimeList](http://myanimelist.net/forum/?topicid=479599) | iOS
+Name | Status | Developer | Open source | Platform
+-----|--------|-----------|-------------|---------
+[AniList](http://myanimelist.net/forum/?topicid=690809) | Active | [SpacePyro](http://myanimelist.net/profile/SpacePyro) | No | iOS
+[Atarashii!](http://myanimelist.net/forum/?topicid=427643) | Active | [AnimaSA](http://myanimelist.net/profile/AnimaSA), [Ratan12](http://myanimelist.net/profile/Ratan12) | [Yes](http://github.com/AnimaSA/Atarashii) | Android
+[iMAL](http://myanimelist.net/forum/?topicid=517387) | Active | [IATGOF](http://myanimelist.net/profile/IATGOF) | No | iOS
+[MAL for Android](http://myanimelist.net/forum/?topicid=252107) | Active | [riotopsys](http://myanimelist.net/profile/riotopsys) | [Yes](http://github.com/riotopsys/malforandroid2) | Android
+[MALicious](http://myanimelist.net/forum/?topicid=477837) | Stalled *(since 2012-10-29)* | [brass2themax](http://myanimelist.net/profile/brass2themax) | No | Android
+[MALO](http://play.google.com/store/apps/details?id=com.malo.activity) | Stalled *(since 2011-07-08)* | ? | No | Android
+[Momo MAL Client](http://play.google.com/store/apps/details?id=net.momo.mal) | Stalled *(since 2013-05-14)* | ? | No | Android
+[My Anime List](http://www.windowsphone.com/en-us/store/app/my-anime-list/d69e1c47-1af9-4021-8745-358ebfc277ae) | Stalled *(since 2013-05-15)* | ? | No | Windows Phone
+[MyAnimeList Client](http://play.google.com/store/apps/details?id=com.bakateam.malclient) | Stalled *(since 2013-07-08)* | ? | No | Android
+[Pocket-MAL](http://myanimelist.net/forum/?topicid=254715) | Stalled *(since 2012-07-31)* | [euks](http://myanimelist.net/profile/euks) | No | iOS
+[Sugoi for MyAnimeList](http://myanimelist.net/forum/?topicid=479599) | Stalled *(since 2013-03-12)* | [Richirudo](http://myanimelist.net/profile/Richirudo) | No | iOS
 
 ### Web services
 
@@ -38,7 +39,7 @@ Name | Developer
 [AnimeAdvice.me](http://animeadvice.me) | [overmes](http://myanimelist.net/profile/overmes)
 [AnimeCF](http://animecf.com) | [jcp](http://myanimelist.net/profile/jcp)
 [hinatachan](http://hinata.taigaforum.com) | ?
-[MALgraph](http://myanimelist.net/clubs.php?cid=30017) | [fri](http://myanimelist.net/profile/fri), [rr](http://myanimelist.net/profile/rr-)
+[MALgraph](http://myanimelist.net/clubs.php?cid=30017) | [fri](http://myanimelist.net/profile/fri), [rr-](http://myanimelist.net/profile/rr-)
 [MyAnimeGraph](http://myanimegraph.k.vu) | [packet](http://myanimelist.net/profile/packet)
 [MyAnimeList Unofficial API](http://myanimelist.net/clubs.php?cid=14973) | [chuyeow](http://myanimelist.net/profile/chuyeow)
 [Suggest Me Anime!](http://sma.keyanifans.com/v3/) | [are595](http://myanimelist.net/profile/are595)
