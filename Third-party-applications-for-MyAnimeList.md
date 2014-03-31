@@ -20,7 +20,7 @@ Name | Status | Developer | Open source | Platform
 Name | Status | Developer | Open source | Platform
 -----|--------|-----------|-------------|---------
 [AniList](http://myanimelist.net/forum/?topicid=690809) | Active | [SpacePyro](http://myanimelist.net/profile/SpacePyro) | No | iOS
-[Atarashii!](http://myanimelist.net/forum/?topicid=427643) | Active | [AnimaSA](http://myanimelist.net/profile/AnimaSA), [Ratan12](http://myanimelist.net/profile/Ratan12) | [Yes](http://github.com/AnimaSA/Atarashii) | Android
+[Atarashii!](http://myanimelist.net/forum/?topicid=427643) | Active | [AnimaSA](http://myanimelist.net/profile/AnimaSA) | [Yes](http://github.com/AnimaSA/Atarashii) | Android
 [iMAL](http://myanimelist.net/forum/?topicid=517387) | Active | [IATGOF](http://myanimelist.net/profile/IATGOF) | No | iOS
 [MAL for Android](http://myanimelist.net/forum/?topicid=252107) | Active | [riotopsys](http://myanimelist.net/profile/riotopsys) | [Yes](http://github.com/riotopsys/malforandroid2) | Android
 [MALicious](http://myanimelist.net/forum/?topicid=477837) | Stalled *(since 2012-10-29)* | [brass2themax](http://myanimelist.net/profile/brass2themax) | No | Android
