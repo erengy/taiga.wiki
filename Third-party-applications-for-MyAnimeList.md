@@ -11,9 +11,10 @@ Name | Status | Developer | Open source | Platform
 [MAL Updater](http://myanimelist.net/clubs.php?cid=907) | Active | [Kotori](http://myanimelist.net/profile/Kotori) | No | Windows
 [MAL Updater OS X](http://myanimelist.net/clubs.php?cid=8948) | Stalled *(since 2012-07-30)* | [chikorita157](http://myanimelist.net/profile/chikorita157) | [Yes](http://github.com/chikorita157/malupdaterosx-cocoa) | Mac
 [MALDeck](http://myanimelist.net/clubs.php?cid=33305) | Stalled *(since 2013-01-01)* | [MALDeck](http://myanimelist.net/profile/MALDeck) | No | Mac, Windows
+[Synchromanica](http://myanimelist.net/forum/?topicid=1082519) | Active | [TocoToucan](http://myanimelist.net/profile/TocoToucan) | No | Windows
 [Taiga](http://myanimelist.net/clubs.php?cid=21400) | Active | [erengy](http://myanimelist.net/profile/erengy) | [Yes](http://github.com/erengy/taiga) | Windows
 [wMAL](http://myanimelist.net/clubs.php?cid=35473) | Active | [z411](http://myanimelist.net/profile/z411) | [Yes](http://github.com/z411/wmal-python) | Linux
-[Zenbu](http://forums.hummingbird.me/t/zenbu-development-log-info-updated-in-development/1583) | Active | [Ippytraxx](http://myanimelist.net/profile/Ippytraxx) | [Yes](http://bitbucket.org/Ippytraxx/zenbu/) | Linux, Windows
+[Zenbu](http://myanimelist.net/forum/?topicid=1139213) | Active | [Ippytraxx](http://myanimelist.net/profile/Ippytraxx) | [Yes](http://bitbucket.org/Ippytraxx/zenbu/) | Linux, Windows
 
 ### Mobile clients
 
@@ -38,6 +39,7 @@ Name | Developer
 [Anime Recommendation Finder](http://myanimelist.net/clubs.php?cid=33431) | [LordHighCaptain](http://myanimelist.net/profile/LordHighCaptain)
 [AnimeAdvice.me](http://animeadvice.me) | [overmes](http://myanimelist.net/profile/overmes)
 [AnimeCF](http://animecf.com) | [jcp](http://myanimelist.net/profile/jcp)
+[Atarashii MAL API](http://bitbucket.org/ratan12/atarashii-api) | [Ratan12](http://myanimelist.net/profile/Ratan12), [motokochan](http://myanimelist.net/profile/motokochan)
 [hinatachan](http://hinata.taigaforum.com) | ?
 [MALgraph](http://myanimelist.net/clubs.php?cid=30017) | [fri](http://myanimelist.net/profile/fri), [rr-](http://myanimelist.net/profile/rr-)
 [MyAnimeGraph](http://myanimegraph.k.vu) | [packet](http://myanimelist.net/profile/packet)
