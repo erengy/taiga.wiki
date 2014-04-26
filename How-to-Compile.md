@@ -7,7 +7,7 @@ Visual Studio 2010 project file is located at `<taiga>\project\vs2010\`. You can
 To build the library:
 
 1. Get the most recent stable version of [libcurl](http://curl.haxx.se).
-2. Open *Visual Studio Command Prompt* and go to `<curl>\winbuild\`.
+2. Open *Visual Studio Command Prompt* and go to `<curl>\winbuild\`. (Alternatively, run `cmd.exe` normally and execute `vcvarsall.bat` - example location: `C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\vcvarsall.bat`.)
 3. Run `nmake /f Makefile.vc mode=static VC=10` (for the debug library, append `DEBUG=yes`).
 4. Copy `<curl>\builds\libcurl-vc10-x86-release-static-ipv6-sspi-spnego-winssl\lib\` to `<taiga>\deps\lib\`.
 5. Rename `libcurl_a.lib` to `libcurl.lib`.
