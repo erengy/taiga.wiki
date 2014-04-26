@@ -1,0 +1,361 @@
+## v1.0.282 (2014-03-21)
+- Version 1.0 is now out of beta!
+- Added Spring 2014 season data.
+- Fixed "No status defined" error.
+- Fixed KMPlayer recognition.
+
+## v1.0.278 (2014-01-24)
+- Added progress colors for on-hold and plan-to-watch to themes.
+- Removed the restriction that prevented changing the list status of airing and not-yet-aired titles.
+- Single-file torrents with no episode number are no longer categorized as Batch.
+- Taiga now remembers sort column and order of anime list after a restart.
+- "Watch next episode" link for dropped anime is now hidden from Now Playing page.
+- "Recently watched" list on Now Playing page now displays 20 items at most.
+- Fixed a bug where posting tweets didn't work due to a recent change in Twitter API.
+- Fixed a bug where anime folders were not created properly on torrent download.
+- Fixed a bug where local episode availability of series with unknown episode count was lost after synchronization.
+- Fixed a minor drawing issue on Now Playing page with custom Windows themes.
+- Fixed some minor issues on high DPI settings.
+
+## v1.0.266 (2013-12-25)
+- Added Winter 2014 season data.
+- Added new discard types (deactivate, hide) to torrent filters.
+- Anime list items, when sorted by progress, are now sorted by their total episode number if other values are equal.
+- Fixed some drawing issues with custom Windows themes.
+- Fixed a bug that caused certain torrent filter conditions to be mixed up.
+- Fixed a bug where URL encoding didn't work as intended.
+- Fixed a bug where the start date of one-episode series wasn't set when they're moved to Completed.
+
+## v1.0.257 (2013-11-22)
+- Taiga is now authorized by MAL to use their API. This means you'll get less errors while trying to synchronize your list from now on.
+- Added a new dialog that displays changelogs of updates. You'll be able to see it when the next update comes along.
+
+## v1.0.255 (2013-11-19)
+- Fixed a bug where the user's list was downloaded but not saved afterward.
+
+## v1.0.254 (2013-11-17)
+- Torrent filters now work a bit differently. You will see a popup message that explains the difference the next time you run Taiga.
+- Taiga no longer overwrites the anime list if MAL returns an invalid response.
+- Added mpv to supported media players.
+- Added a new option to disable creating anime subfolders for torrent downloads.
+- Added buttons to Settings dialog to move torrent filters up and down.
+- Added a link to the home page of Taiga to About dialog.
+- Removed some confusing operators from filter condition dialog.
+- Changed the cue text of the search bar so that its purpose is more clear.
+- Changed the default balloon tooltip format for Now Playing.
+- Changed nyaa.eu links to nyaa.se.
+- Sorting list by progress now displays items with new episodes available on top.
+- Checking/unchecking items in Torrents dialog now selects/discards immediately.
+- Discarded torrents are now remembered after a restart.
+- Taiga now starts up and shuts down much faster on certain systems with unresponsive windows.
+- Fixed recognition for Crunchyroll and ANN.
+- Fixed a bug that caused a crash where the user somehow had a setting for an anime that didn't exist in the local database.
+- Fixed a bug where scan available episodes feature didn't check for folders.
+- Fixed a bug where available episodes weren't drawn properly for items with total number of episodes unknown.
+- Fixed a bug where the progress bar of the playing anime didn't update properly.
+- Fixed a bug where the status bar text wasn't cleared after a media player's title changes.
+- Fixed a bug where newlines were appended to the debug log.
+
+## v1.0.244 (2013-09-30)
+- Added Fall 2013 season data.
+- Added Winter 2011 season data for completeness.
+- Updated all previous season data. Taiga should now include all anime that has aired since Dec 2010, except the ones that are rated Rx Hentai.
+- Added 3GP to supported video extensions.
+- Added producers line to Anime Information dialog. This information is currently available only for the series included in season data.
+- Removed "Display episode count" option. Episode numbers are now always visible.
+- Play random episode feature now plays only the next episode of a series, and is much faster on consecutive uses.
+- Recognition engine now gives priority to user synonyms over default ones.
+- Scanning available episodes at startup now doesn't check folders to avoid performance issues.
+- Taiga now can be opened by a single-click on the tray icon.
+- Fixed a bug where the number of watched episodes being greater than total number caused a drawing issue. Wrong numbers are now highlighted to give users a hint.
+- Fixed a bug where episode availability wasn't set properly when file monitor detected a new episode.
+- Fixed a bug where every second click on the same decrement button caused the last queued item to be removed.
+- Fixed a bug where radio buttons were not initialized correctly on settings pages.
+- Fixed a bug where some media players were not detected on Windows 8.1.
+
+## v1.0.239 (2013-09-12)
+- Added a new option to Anime Information dialog: "Use the first alternative title to search for torrents"
+- Changed the naming convention for winter seasons (e.g., the season from Dec 2012 to Feb 2013 is now called Winter 2013 instead of Winter 2012).
+- Progress buttons on Anime List are now displayed on hover instead of selection.
+- Score column of Anime List now displays a simple dropdown box.
+- Alternative row color of list controls is now compatible with dark Windows themes.
+- While sorting Anime List by progress, items are now compared by watched episodes if total episodes is unknown.
+- Setup now displays a message box on installation if the application is still running after 3 seconds.
+- Fixed a bug where auto-updating the application when it's auto-started by Windows caused another copy of Taiga to get installed.
+- Fixed a bug where searching for files or folders caused a crash.
+- Fixed a bug where it wasn't possible to set watched episodes to 0.
+- Fixed a bug where only the first item in queue was processed when auto synchronization is disabled.
+- Fixed a bug where Now Playing dialog wasn't updated after switching accounts.
+- Fixed a flickering issue on Statistics dialog.
+
+## v1.0.234 (2013-08-22)
+- Now Playing page now displays similar titles when no exact match is found.
+- Available episodes information is no longer lost after synchronization.
+- Aired episodes indicator on Anime List progress bars is now drawn for all list items.
+- Slightly modified the default Anime List progress bar colors.
+- Simplified the default text for Now Playing tooltips.
+- Removed login status from taskbar icon's tooltip text.
+- Taiga now displays a busy cursor while searching for an episode to play.
+- Fixed a bug where newly added list items were not recognized.
+- Fixed a bug where Plan to Watch tab on Anime List wasn't automatically selected.
+- Fixed a bug where separators on Anime List progress bars were drawn incorrectly.
+- Fixed a bug where taskbar progress didn't get updated while scanning available episodes.
+- Fixed a bug where "Ignore files outside of root folders" feature didn't function properly.
+
+## v1.0.231 (2013-08-16)
+- Fixed a bug where Taiga crashed if "Ask for confirmation" option is selected.
+- Fixed a bug where play random anime feature didn't work.
+
+## v1.0.230 (2013-08-14)
+- Adjusted minimum width and height of the application window.
+- Adjusted Statistics dialog's height so that it fits into the application window's default height.
+- Confirmation dialogs for list updates are now queued so that they're displayed in the right order.
+- Confirmation dialogs for list updates no longer activate application window.
+- Double-click action is no longer triggered if the cursor is over a progress button.
+- Once a media player is detected and the running anime is recognized, Taiga now sticks with it until the media player window is closed, instead of turning its attention toward new media player instances.
+- Play random anime feature now displays an error message if it fails.
+- Scan available episodes feature now checks if any root folder is set.
+- Scan available episodes feature now gives priority to Currently Watching.
+- Scan available episodes feature now tries to find the anime folder for all scanned list items.
+- Skype sharing now works as intended.
+- Taiga now restores the previous Skype mood message instead of clearing it.
+- Fixed a bug where checking for torrents displayed a meaningless error message.
+- Fixed a bug where failed update downloads weren't handled correctly.
+- Fixed a bug where multiple confirmation dialogs for a single episode appeared.
+- Fixed a bug where recognition sometimes failed if delay time is set to 0.
+- Fixed media player detection on Windows 8.
+
+## v1.0.226 (2013-08-04)
+- Added a new setting: "Go to Now Playing when an episode is recognized"
+- Added a new setting: "Ignore files outside of root folders"
+- Added context help button to Settings dialog.
+- Added context menu to History dialog.
+- Re-organized some options in Settings dialog.
+- Application window is now activated when clicked on a notification.
+- Invalid anime folders are now cleared when user tries to open them.
+- "Hide sidebar" option and the toggles in Tools menu are now saved.
+- Life spent watching statistic is now a bit more accurate.
+- After synchronizing, Anime List dialog now stays on currently selected tab instead of switching to Currently Watching tab.
+- Anime List dialog no longer displays not-in-list items when filtered.
+- Search dialog now displays its results in groups.
+- Media player settings are now stored in settings.xml rather than media.xml.
+- Torrents that include "Vol." in their titles are now categorized as Batch.
+- Fixed a bug where setting fansub group preference caused Taiga to crash.
+- Fixed a bug where very long anime titles caused Taiga to crash.
+- Fixed a bug where some list items were not highlighted.
+- Fixed a bug where the right-click menu of Search dialog didn't update correctly.
+- Fixed a bug where newline characters in synopsis text disappeared.
+- Fixed recognition of Google Chrome, Mozilla Firefox and Opera.
+- Fixed recognition of MPC-BE.
+
+## v1.0.217 (2013-07-10)
+- Edit button in Now Playing dialog is now shown as "Add to list" for items not in list.
+- File size information is now parsed and displayed for NyaaTorrents feed.
+- Statistics dialog now displays the amount of scores next to score distribution bars.
+- When clicked on Now Playing balloon tooltip, Now Playing dialog is shown and main window is activated.
+- Added a checkbox to select/deselect all media players (works only in Vista and above).
+- Fixed a bug where progress buttons didn't refresh after clicking on one.
+- Fixed a bug where selected list item's progress buttons were still drawn after switching tabs.
+- Fixed a bug where removing fansub group preference from anime information dialog didn't work.
+- Fixed a bug where dropping folders over root folders page didn't work.
+- Fixed a couple of bugs with the recognition engine.
+- Fixed(?) a bug where the image in Now Playing dialog wasn't drawn properly.
+
+## v1.0.215 (2013-07-03)
+We are now in beta! Yay!
+
+## v0.9.214 (2013-07-03)
+- Added Summer 2013 season data.
+
+## v0.9.178 (2013-04-01)
+- Added Spring 2013 season data.
+
+## v0.9.176 (2013-01-01)
+- Added Winter 2012 season data.
+- Updated useful links menu.
+- Added Media Player Classic - BE to supported media players.
+- Fixed a couple of producer names in Fall 2012 season data.
+
+## v0.9.169 (2012-10-07)
+- Added Fall 2012 season data, renamed "Fall 2012 Anime Group".
+- Added a simple score histogram to the statistics window.
+- Added Twitter API v1.1 compatibility.
+- Fixed a bug which caused Skype settings to overwrite HTTP settings.
+- Implemented another temporary fix for invalid XML encoding that is used by MAL API.
+
+## v0.9.165 (2012-06-26)
+- Added Summer 2012 season data.
+- Character limit on RSS source input box is no more.
+- Disabling balloon tooltips now works as intended.
+- Fixed a progress bar drawing issue for available episodes.
+- Fixed a bug where start and finish dates were not saved properly in some circumstances.
+- Fixed Spring 2012 anime season's name.
+- Renamed "Spring 2012 Anime Group" to "Summer 2012 Anime Group".
+- Renamed search dialog's title to "Search MyAnimeList".
+
+## v0.9.140 (2012-03-25)
+- Added Spring 2012 season data.
+- Anime with zero popularity are now sorted correctly.
+- Invalid synopses are not drawn on season browser anymore.
+- Changed "Winter 2011 Anime Group" to "Spring 2012 Anime Group".
+- Fixed a bug which caused torrent application mode to be ignored.
+- Fixed a bug which caused last window position and size settings to get corrupted.
+
+## v0.9.138 (2012-01-21)
+- New feature: Streaming media recognition. Three web browsers (Google Chrome, Mozilla Firefox, Opera) and five streaming video providers (Anime News Network, Crunchyroll, Veoh, Viz Anime, YouTube) are supported with this release.
+- Improved control over the event queue: You can now remove individual items, and change their positions using Ctrl+Up/Down key combinations. Event dialog columns are simplified and also display items to be added or removed from your list.
+- Added a timer to the status bar of main dialog, which shows the remaining time to a list update.
+- Added SMPlayer2 to supported media players list.
+- Changed main search bar behavior: List filtering is now separated from other search modes.
+- Taiga now remembers its last position and size on start-up. You can enable this feature via Settings > Program > General.
+- "8bit", "10bit" and "Hi10p" in file names are now recognized as video keywords.
+- Video resolutions on feed filters are now compared as numbers (so that "1080p" is greater than "1280x720", for example).
+- Fixed parsing of TokyoTosho search results.
+- Fixed the issues with default connection mode.
+- Fixed a bug that caused Taiga to crash on adding a new torrent filter.
+- Applied several fixes on the recognition engine to further improve handling of some special cases.
+- Added Winter 2011-2012 season data and updated the previous ones.
+- Anime titles starting in november now belong to fall season instead of winter.
+- Torrent dialog input is now disabled when a search is being made.
+- Update button on event dialog now works even if the user is not logged in.
+- Searching a torrent site via the main search bar doesn't produce a beep sound anymore.
+- It is not possible to search an empty string via the main search bar anymore.
+
+## v0.8.121 (2011-08-18)
+- New feature: Season browser. Spring, Summer and Fall 2011 anime seasons are included in this release.
+- Event queue now tries to combine new items with previous ones in order to spend less time updating and cause less load on MAL servers.
+- Fixed several issues related to the event queue that caused some updates to fail.
+- Fixed a recognition issue with videos played over network.
+- Fixed play next episode menu item for anime with unknown total episode number.
+- Fixed User Account Control related issues on Vista and 7.
+- Fixed a bug that caused Taiga to crash on XP.
+- Fixed the drawing issue of reset search button on XP.
+
+## v0.8.107 (2011-08-03)
+- New feature: Automatic updater. Hopefully this will save you some time on future updates, and deliver important bug fixes instantly.
+- Major improvement: A new torrent filtering system. Written from scratch, it gives you extensive control over which files to keep by setting conditions and limits, while providing an easy start with several preset filters.
+- Recognition engine takes its share on improvements, including better recognition of movies and other one-episode series, support for more episode prefixes, transliteration of some common characters and better handling of episode ranges.
+- Taiga now uses static linking in order to resolve the Visual C++ Libraries requirement, which means that the annoying error message about the MSVCP100.dll is gone.
+- Added a simple message window to display anime list statistics such as total episode count, life spent watching, mean score and score deviation, all calculated by Taiga instead of relying on values provided by MAL.
+- Added Light Alloy and UMPlayer to supported media players list.
+- Fixed some minor memory leaks in anime information dialog and torrent dialog.
+- Fixed redirection issues with torrent sources.
+- Optimized theme icons to save up on some additional space.
+- Cached anime images older than a week are now re-downloaded for titles that have not finished airing yet.
+- It is now possible to select and copy the title and alternative titles from anime information dialog.
+- It is now possible to discard torrent results via the right-click menu or the Discard All button.
+- Taiga now identifies itself as "Taiga/0.8" instead of "Mozilla/5.0" on HTTP connections.
+- Many other improvements, including but not limited to real-time airing status fetching, more intuitive list sorting, faster tab switching, improved handling of re-watching status, support for more special characters in anime search results, better interpretation of anime seasons and scripting entities.
+
+## v0.7.60 (2011-02-13)
+- Twitter updates are back on with OAuth support. You don't need to enter your user name and password anymore; just authorize Taiga to post to your account via settings dialog and it's done.
+- Taiga can now monitor your anime folders for episode availability. This means that new files that are downloaded by a torrent application for example, are detected and shown on your list immediately. You can enable this feature from Anime folders > Root > Monitor at the settings dialog.
+- It is now possible to see available episodes at progress bars of list items, instead of queued episodes. See: Program > List > Progress.
+- Added support for gzipped content encoding, now that it is supported by MAL. List downloads are much faster now.
+- Added fansub group filtering for individual anime titles to compare with torrent files. Note that this is just a temporary solution until a full-fledged filter system is implemented, probably in the next major release.
+- Recognition engine is at least two times faster and more reliable with the latest optimizations, although it's not perfect yet.
+- Anime information dialog now shows genre, popularity and rank values as well.
+- Completed titles can now be set as re-watching from anime information dialog.
+- You can now search torrents from the search bar at main window.
+- Special characters are now displayed correctly in most cases for search results. If not, blame MAL's crappy encoding.
+- Fixed a bug where a media player that uses MadVR as its video renderer caused Taiga to freeze.
+- Fixed a problem which caused Taiga to crash when a DVD is played using MPC/MPC-HC.
+- ...and many other minor bug fixes and general improvements! (This should be the obligatory last item of all release notes, yes.)
+
+## v0.6.21 (2010-12-12)
+- Taiga now mostly works in true offline fashion. You can immediately see the effects on your list after watching a new episode, moving a title to on hold, etc. If you are not logged in, queued episodes can be seen in light green on progress bars.
+- There is no individual dialog to edit anime details now; it is merged with the anime information dialog, which is also redesigned.
+- 64-bit version of PotPlayer is now supported. Group names are also correctly recognized for both versions.
+- Event queue is a bit smarter now; it validates values before processing them.
+- Added timers to check queued events for previously failed updates (every minute) and to check for new episodes (every 30 minutes). It is not possible to change these values for now.
+- Additional themes are now supported, but not yet encouraged. You can make a copy of the Default folder to change whatever you want, and select that theme from the Settings dialog.
+- Changed default size of the main window.
+- Removed default status text ("Taiga is ready"). Status text now returns to current anime title, if there is one being watched at that moment.
+- Preview text at script format dialog is now selectable.
+- Torrent filter dialog now remembers last text value. Torrent filters now have their own icons.
+- Special characters in anime synopses and synonyms for search results should be shown correctly now.
+- Fixed a bug which caused a crash after refreshing list while the search window is open.
+
+## v0.5 (2010-10-16)
+- List search input is now split into words and evaluated separately.
+- TokyoTosho searches are now made within Taiga using Yahoo pipes.
+- Twitter announcements are disabled until Taiga supports OAuth. =(
+- Fixed a bug which caused invalid video files to be recognized as new episodes.
+- Fixed a bug where anime titles longer than 64 characters caused a crash on update process.
+- Shows with not yet aired status are now recognized if current date is equal or greater than their start date.
+
+## v0.5 (2010-08-10)
+- Added a button to the right side of the search field to clear the text.
+- Added a right click menu to torrent items.
+- Fixed a bug where searching for titles such "Lucky ™ Star" or "BlackšRock Shooter" did not return any result.
+- Fixed a bug which caused a MAL search page to open everytime a new episode is detected.
+- You can now search MAL for unrecognized titles using the search window.
+- You can now add new anime titles to your list from search results by right clicking on them.
+- You can now remove any title from your list using Edit menu or Delete key.
+
+## v0.5 (2010-08-03)
+- Added a new window where you can search MyAnimeList for anime titles and view their information.
+- Added italic text character to IRC character menu, which is now supported by the new stable version of mIRC.
+- Added NyaaTorrents to default torrent sources list. Removed Scarywater, which will be added again if goes back up.
+- Added PotPlayer to supported media players.
+- Changed the status message that is shown when Taiga fails to log in to MAL.
+- Fixed a bug where filters with multiple words did not work.
+- Fixed a bug which caused torrents of titles with only 1 episode did not get selected.
+- Fixed a bug which corrupted announcement text in the new version of mIRC.
+- It's not possible to open multiple settings dialogs now.
+- Search box doesn't produce a beep sound after pressing enter or escape key anymore.
+- Size values of torrent files are now sorted properly.
+- Taiga now uses environment variables for media player paths, which are more reliable especially on 64-bit systems.
+- Transferred data size is now expressed in KBs instead of bytes.
+
+## v0.5 (2010-07-20)
+- Added a sub menu with color names to IRC characters menu.
+- Added "send to all connected servers" option to mIRC announcements.
+- Added global filters and preferences for torrent files.
+- Added more options to torrent downloading.
+- Changed default Twitter format string to discourage spamming.
+- Fixed a bug where examining very short file names led to a crash.
+- Fixed a bug where context menu for the tray icon did not disappear.
+- Automatic announcements are now made after delay time is up, not immediately.
+- Folder of an anime title is now only set automatically if the folder is under a previously set root folder.
+- Pre-downloaded torrent files are now filtered out.
+- Taiga now works with absolute paths instead of relative ones.
+- Torrent notifications are now not queued as older notifications become irrelevant in time.
+- Tray icon tooltip now shows the correct status after logging out.
+- While checking for new version of Taiga, new builds are now expressed as such, not as new versions.
+- Minor improvements over recognition engine
+
+## v0.5 (2010-07-12)
+- Fixed a problem with changing the torrent application path. You don't need to download this build if you don't have problems changing this value.
+- Taiga now tries to check the associated application for .torrent files before applying the default value.
+
+## v0.5 (2010-07-11)
+- New feature: Torrent downloader
+- Added %file% and %folder% variables to scripting.
+- Added $pad, $replace, $substr, $triml and $trimr functions to scripting.
+- Added bold, reverse, underline and disable all characters to IRC character menu.
+- Added "Do nothing" option for double and middle click actions.
+- Fixed comparison functions' behavior with empty strings.
+- Episode value is now shown without leading zeros.
+- Right clicking on score field of an anime list item now opens up score menu.
+- Minor improvements to recognition engine
+
+## v0.5 (2010-07-04)
+- Added a menu bar to main window.
+- Added a spin control to episode input dialog.
+- Added release notes to version checking.
+- Added more options to mIRC announcement.
+- Added manual announcements feature.
+- Added new functions to string formatting.
+- Added synchronization button to main toolbar.
+- Removed text from main toolbar to make buttons fit.
+- Changed default values of format string variables.
+- Changed default format strings of HTTP and mIRC announcements.
+- Changed %status% variable to %playstatus% for clarification.
+- Fixed recognition problem with new versions of Media Player Classic Home Cinema.
+- Tray icon is now automatically re-added if explorer crashes and restarts.
+- HTTP errors are now shown with their explanations.
+- Other small improvements and dozens of minor bug fixes.
+
+## v0.5 (2010-06-09)
+First public release.
