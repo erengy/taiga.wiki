@@ -11,7 +11,7 @@ Name | Status | Developer | Open source | Platform
 [MAL Updater](http://myanimelist.net/clubs.php?cid=907) | Active | [Kotori](http://myanimelist.net/profile/Kotori) | No | Windows
 [MAL Updater OS X](http://myanimelist.net/clubs.php?cid=8948) | Stalled *(since 2012-07-30)* | [chikorita157](http://myanimelist.net/profile/chikorita157) | [Yes](http://github.com/chikorita157/malupdaterosx-cocoa) | Mac
 [MALDeck](http://myanimelist.net/clubs.php?cid=33305) | Stalled *(since 2013-01-01)* | [MALDeck](http://myanimelist.net/profile/MALDeck) | No | Mac, Windows
-[Synchromanica](http://myanimelist.net/forum/?topicid=1082519) | Active | [TocoToucan](http://myanimelist.net/profile/TocoToucan) | No | Windows
+[Synchromanica](http://apps.microsoft.com/windows/app/synchromanica/fb9e425c-966d-463f-9e86-b5f597bba77f) | Active | [TocoToucan](http://myanimelist.net/profile/TocoToucan) | [Yes](https://bitbucket.org/TocoToucan/synchromanica) | Windows
 [Taiga](http://myanimelist.net/clubs.php?cid=21400) | Active | [erengy](http://myanimelist.net/profile/erengy) | [Yes](http://github.com/erengy/taiga) | Windows
 [wMAL](http://myanimelist.net/clubs.php?cid=35473) | Active | [z411](http://myanimelist.net/profile/z411) | [Yes](http://github.com/z411/wmal-python) | Linux
 [Zenbu](http://myanimelist.net/forum/?topicid=1139213) | Active | [Ippytraxx](http://myanimelist.net/profile/Ippytraxx) | [Yes](http://bitbucket.org/Ippytraxx/zenbu/) | Linux, Windows
