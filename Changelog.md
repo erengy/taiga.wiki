@@ -1,3 +1,32 @@
+## v1.1.0 (2014-06-20)
+- Added a new service: Hummingbird (http://hummingbird.me)
+- Added "8-bit" and "10-bit" to video keywords.
+- Added list icons to History page.
+- Added Support link to Help menu.
+- Added command line argument: -debug
+- Added script variable: %animeurl%
+- Removed Messenger sharing.
+- Removed popularity from Anime Information dialog.
+- Improved file search algorithm.
+- Improved sorting Anime List by season.
+- Improved performance of web browser detection.
+- Updated anime data for previous seasons.
+- Anime Information dialog now displays its status on its title.
+- It's now possible to cancel a list update by clicking on the timer.
+- It's now possible to switch tabs on Anime List with Ctrl+Tab keys.
+- It's now possible to refresh Anime Information dialog with the F5 key.
+- Simultaneous connections are now limited to 6 per hostname, 10 in total.
+- Minimum value for list update delay time is now set to 10 seconds.
+- Minimum value for torrent check interval is now set to 10 minutes.
+- Fixed a bug where metadata returned from MyAnimeList wasn't parsed properly.
+- Fixed a bug where MyAnimeList returned an invalid response (HTTP error #12152).
+- Fixed a bug where the episode number of video files wasn't detected properly.
+- Fixed a bug where recently added anime weren't counted on Anime List tabs.
+- Fixed a bug where script variables weren't replaced properly.
+- Fixed a bug where the ampersand character wasn't displayed on Now Playing page.
+- Fixed a bug where the status icons on the anime list weren't updated.
+- Fixed a bug where a certain distribution of PotPlayer wasn't detected.
+
 ## v1.0.282 (2014-03-21)
 - Version 1.0 is now out of beta!
 - Added Spring 2014 season data.
