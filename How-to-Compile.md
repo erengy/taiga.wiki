@@ -1,4 +1,4 @@
-Visual Studio 2010 project file is located at `<taiga>\project\vs2010\`. You can use the Express Edition, which is [freely available](http://www.visualstudio.com/downloads). Newer versions should work as well.
+Visual Studio 2013 project file is located at `<taiga>\project\vs2013\`. You can use the Express Edition, which is [freely available](http://www.visualstudio.com/downloads). Older versions (2010 and 2012) should work as well.
 
 ## Dependencies
 
