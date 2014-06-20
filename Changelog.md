@@ -1,3 +1,17 @@
+## v1.1.3 (2014-06-21)
+- Added a note about Hummingbird usernames to Settings dialog.
+- Added Hummingbird thread link to About dialog.
+- Removed transparency of dragged windows.
+- Scores are now displayed out of 5.0 instead of 10 for Hummingbird.
+- Fixed an issue where English titles appeared blank.
+- Fixed an issue where root folders menu was not updated.
+
+## v1.1.2 (2014-06-20)
+- Fixed a bug where the application's version number was not parsed properly.
+
+## v1.1.1 (2014-06-20)
+- Fixed a potential issue with anime IDs.
+
 ## v1.1.0 (2014-06-20)
 - Added a new service: Hummingbird (http://hummingbird.me)
 - Added "8-bit" and "10-bit" to video keywords.
