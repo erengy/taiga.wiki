@@ -1,3 +1,11 @@
+## v1.1.4 (2014-06-22)
+- Added new shortcut keys to Anime List (Enter acts as double-click, Ctrl+P plays next episode).
+- Added context-menu key support to Anime List.
+- Fixed the position of cancel button that appears on filter/search box.
+- Fixed a bug where queued updates added before upgrading to v1.1.0 caused synchronization to fail.
+- Fixed a bug where anime folders that no longer exist caused issues.
+- Fixed a bug where F5 key on Anime Information dialog didn't work as intended.
+
 ## v1.1.3 (2014-06-21)
 - Added a note about Hummingbird usernames to Settings dialog.
 - Added Hummingbird thread link to About dialog.
