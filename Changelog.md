@@ -1,3 +1,13 @@
+## v1.1.5 (2014-07-04)
+- Added Summer 2014 season data.
+- Improved auto-synchronization: It no longer requires the user to manually synchronize once.
+- Improved progress display for long-running series on Anime List.
+- Fixed a bug where empty items appeared on Anime List.
+- Fixed a bug where invalid History items caused a crash.
+- Fixed a bug where next episode path became invalid after synchronization.
+- Fixed a bug where setup could not restart Taiga if Close to Tray option was enabled.
+- Fixed a bug where redirections to HTTPS didn't work.
+
 ## v1.1.4 (2014-06-22)
 - Added new shortcut keys to Anime List (Enter acts as double-click, Ctrl+P plays next episode).
 - Added context-menu key support to Anime List.
