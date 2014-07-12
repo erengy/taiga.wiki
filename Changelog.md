@@ -1,3 +1,13 @@
+## v1.1.6 (2014-07-12)
+- Updated Summer 2014 season data.
+- Anime List now retains its position after a change is made, rather than jumping to top.
+- Eliminated flickering of some controls for a more visually pleasing experience.
+- Existing HTTP connections are now reused if possible, which makes things slightly faster.
+- Fixed a bug where changing anime status to plan-to-watch didn't work.
+- Fixed a bug where Open Folder menu item didn't work properly if no anime folder was set.
+- Fixed a bug where Refresh Data menu item on Seasons page didn't work as intended.
+- Fixed a bug where Taiga failed to restart itself after manual update checks.
+
 ## v1.1.5 (2014-07-04)
 - Added Summer 2014 season data.
 - Improved auto-synchronization: It no longer requires the user to manually synchronize once.
