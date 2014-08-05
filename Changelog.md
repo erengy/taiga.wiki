@@ -1,3 +1,18 @@
+## v1.1.7 (2014-08-05)
+- Added import/export feature for torrent filters.
+- Added ACE Player HD to supported media players.
+- Added Haruhichan to torrent feeds list.
+- Updated search menu links at Anime List.
+- Renamed headers at Anime Information dialog.
+- Clarified tooltip text on progress bar when all episodes are on computer.
+- Taiga now ignores hidden/system files and directories while searching for new episodes.
+- Fixed a bug where deleted Anime List items were still displayed.
+- Fixed a bug where feed filter check marks reverted to their previous state.
+- Fixed a bug where filenames with "[Locodol]" weren't parsed properly.
+- Fixed a bug where proxy settings didn't work.
+- Fixed a bug where switching services messed up local database.
+- Fixed a bug where Taiga crashed on unavailable season data.
+
 ## v1.1.6 (2014-07-12)
 - Updated Summer 2014 season data.
 - Anime List now retains its position after a change is made, rather than jumping to top.
