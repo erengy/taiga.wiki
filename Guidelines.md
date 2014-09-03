@@ -1,6 +1,6 @@
 So you want to contribute to Taiga, and wondering how? Here's how!
 
-First of all, I'm in desperate need for someone to review the codebase in order to point out any non-obvious mistakes and possible improvements. I try my best at learning new things and applying best practices, but I can only go so far by myself. If you're a seasoned programmer experienced in C++, here I am, begging for your help (see the [development branch](https://github.com/erengy/taiga/tree/develop) for the most up-to-date source code).
+First of all, I'm in desperate need for someone to review the codebase in order to point out any non-obvious mistakes and possible improvements. I try my best at learning new things and applying best practices, but I can only go so far by myself. If you're a seasoned programmer experienced in C++, here I am, begging for your help.
 
 While I do have high standards, you don't need to be an expert in order to contribute to Taiga. You can always fix an annoying bug or add a small but convenient feature. If you've come here for a bullet list of guidelines, I won't leave you hanging: 
 
