@@ -1,3 +1,21 @@
+## v1.1.8 (2014-09-22)
+- Added Fall 2014 season data.
+- Added support for AnimeLab and DAISUKI.
+- Added a note to Settings dialog about how HTTP sharing works.
+- Improved detection of ANN, Crunchyroll and Viz.
+- Improved handling of connection errors and invalid files.
+- Improved list update cancellation.
+- Improved torrent notifications.
+- Controls in Anime Information dialog are no longer disabled according to list status.
+- Rewatching anime are now only displayed on Currently Watching tab, with an indicator.
+- Unknown season values are now painted in gray on Anime List.
+- Fixed a bug that caused a crash while searching for new episodes.
+- Fixed a bug where files on shared folders were not detected.
+- Fixed a bug where synopses retrieved from MAL included BBCode.
+- Fixed a bug where Taiga couldn't handle passwords with special characters.
+- Fixed a bug with the weekly stats in History.
+- Fixed Twitter authorization URL.
+
 ## v1.1.7 (2014-08-05)
 - Added import/export feature for torrent filters.
 - Added ACE Player HD to supported media players.
