@@ -14,3 +14,12 @@ There are at least two ways to enable debug mode:
 2. Right-click on the shortcut and choose *Properties*.
 3. Append ` -debug` to *Target*.
   - e.g. `C:\Users\erengy\AppData\Roaming\Taiga\Taiga.exe -debug`
+
+## Warning!
+
+If you're going to share your `Taiga.log` with someone else, please be aware that the file may include sensitive information.
+
+- For Hummingbird, look up `/authenticate` URLs
+- For MyAnimeList and Twitter, look up `Authorization` headers
+
+To be extra safe, send the file via an email or a private message, rather than posting it to a public place.
