@@ -1,3 +1,38 @@
+## v1.1.9 (2014-11-12)
+- Improved torrent preference filters.
+- Improved torrent notifications for episode intervals.
+- Added an option to not automatically open downloaded torrent files.
+- Added an option to display community ratings on Anime List for Hummingbird.
+- Added HTTPS connection option for Hummingbird.
+- Added support for "S01E##" pattern in filenames.
+- Updated Summer 2014 and Fall 2014 season data.
+- Anime poster images are now refreshed properly.
+- Refreshing season data is now faster for Hummingbird.
+- Rewatch status is now synchronized with Hummingbird.
+- HTTP requests and responses are now logged in debug mode.
+- Added "Add to list" link to Anime Information dialog.
+- Disabled horizontal resizability of Statistics page.
+- Reduced minimum width of main window and list columns.
+- Season column of Anime List now displays proper values for Hummingbird.
+- Episode intervals are now properly displayed on Now Playing page.
+- It's now possible to run links by pressing Enter.
+- Sync button tooltip now displays service name.
+- When a series' airing month is unknown, it's now displayed as just "2015" instead of "Unknown 2015".
+- Fixed Google Chrome detection.
+- Fixed a bug where the playing episode wasn't recognized immediately after being added to anime list.
+- Fixed a bug where scanning a Samba folder didn't work.
+- Fixed a bug where local database statistics didn't get calculated.
+- Fixed a bug where synopses retrieved from MAL included URL BBCode.
+- Fixed a bug where Taiga crashed when the computer disconnected from network.
+- Fixed a bug where Taiga told uTorrent to download to a non-existent location.
+- Fixed a bug where Taiga logged unintended warnings.
+- Fixed a bug where the start date of single-episode anime wasn't set properly.
+- Fixed a bug where Anime List progress bars were drawn twice.
+- Fixed a bug where the separator was drawn incorrectly on Anime List progress bars.
+- Fixed a bug where Anime Information dialog was refreshed repeatedly for not-yet-aired anime.
+- Fixed Hummingboard URL in external links.
+- Fixed stream-provider URLs in Settings dialog.
+
 ## v1.1.8 (2014-09-22)
 - Added Fall 2014 season data.
 - Added support for AnimeLab and DAISUKI.
