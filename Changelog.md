@@ -1,3 +1,10 @@
+## v1.1.10 (2014-11-18)
+- Added support for Firefox Developer Edition.
+- Improved user authentication for Hummingbird.
+- Fixed a bug where invalid themes were listed on Settings dialog.
+- Fixed a bug where subdirectories were ignored while searching for episodes.
+- Fixed a bug where tags with an ampersand character caused an error for MyAnimeList.
+
 ## v1.1.9 (2014-11-12)
 - Improved torrent preference filters.
 - Improved torrent notifications for episode intervals.
