@@ -1,3 +1,20 @@
+## v1.1.11 (2015-01-05)
+- Added Winter 2015 anime season data.
+- Added support for Kodi (XBMC).
+- Improved keyboard navigation for main window and Anime Information dialog.
+- Improved list header resizing on History and Torrents pages.
+- Improved sorting Anime List by progress.
+- Reduced minimum window size to 320x240.
+- Taiga now remembers its position on a secondary monitor.
+- Fixed English title display for Hummingbird.
+- Fixed a bug where batch releases without an episode number got discarded.
+- Fixed a bug where focus was stolen from the active media player.
+- Fixed a bug where mIRC channel setting did not work properly.
+- Fixed a bug where move option was displayed for series being rewatched.
+- Fixed a bug where start/finish date of an anime was reset if the day/month value was not present.
+- Fixed a bug where Taiga crashed on playing random anime.
+- Fixed a bug where too many available episodes were drawn on progress bars.
+
 ## v1.1.10 (2014-11-18)
 - Added support for Firefox Developer Edition.
 - Improved user authentication for Hummingbird.
