@@ -5,7 +5,7 @@ Name | Status | Developer | Open source | Platform
 [HAPU](http://myanimelist.net/clubs.php?cid=37723) | Active | [inket](http://myanimelist.net/profile/inket) | No | Mac
 [MAL Updater](http://myanimelist.net/clubs.php?cid=907) | Active | [Kotori](http://myanimelist.net/profile/Kotori) | No | Windows
 [MAL Updater OS X](http://myanimelist.net/clubs.php?cid=16059) | Active | [chikorita157](http://myanimelist.net/profile/chikorita157) | [Yes](http://github.com/chikorita157/malupdaterosx-cocoa) | Mac
-[Synchromanica](http://apps.microsoft.com/windows/app/synchromanica/fb9e425c-966d-463f-9e86-b5f597bba77f) | Active | [TocoToucan](http://myanimelist.net/profile/TocoToucan) | [Yes](https://bitbucket.org/TocoToucan/synchromanica) | Windows
+[Synchromanica](http://apps.microsoft.com/windows/app/synchromanica/fb9e425c-966d-463f-9e86-b5f597bba77f) (Link Dead) | Active (?) | [TocoToucan](http://myanimelist.net/profile/TocoToucan) | [Yes](https://bitbucket.org/TocoToucan/synchromanica) (Link Dead) | Windows
 [Taiga](http://myanimelist.net/clubs.php?cid=21400) | Active | [erengy](http://myanimelist.net/profile/erengy) | [Yes](http://github.com/erengy/taiga) | Windows
 [Trackma](http://myanimelist.net/clubs.php?cid=35473) | Active | [z411](http://myanimelist.net/profile/z411) | [Yes](http://github.com/z411/trackma) | Linux
 [AniChou](http://myanimelist.net/clubs.php?cid=10642) | Stalled *(since 2009-04-25)* | [evilsage4](http://myanimelist.net/profile/evilsage4), [Necrotex](http://myanimelist.net/profile/Necrotex), [skriticos](http://myanimelist.net/profile/skriticos), [Wile](http://myanimelist.net/profile/Wile) | [Yes](http://github.com/skriticos/ac) | Linux
