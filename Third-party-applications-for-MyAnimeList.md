@@ -39,6 +39,7 @@ Name | Status | Developer | Open source | Platform
 Name | Developer
 -----|----------
 [Anime Recommendation Finder](http://myanimelist.net/clubs.php?cid=33431) | [LordHighCaptain](http://myanimelist.net/profile/LordHighCaptain)
+[Anime Recommendations](http://anime-recommendations.com) | [UDP](http://myanimelist.net/animelist/UDP)
 [AnimeAdvice.me](http://animeadvice.me) | [overmes](http://myanimelist.net/profile/overmes)
 [AnimeCF](http://animecf.com) | [jcp](http://myanimelist.net/profile/jcp)
 [Atarashii MAL API](http://bitbucket.org/ratan12/atarashii-api) | [Ratan12](http://myanimelist.net/profile/Ratan12), [motokochan](http://myanimelist.net/profile/motokochan)
