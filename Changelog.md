@@ -1,3 +1,58 @@
+## v1.2.0-beta (2015-03-22)
+- New feature: Improved anime recognition
+- New feature: Multiple selection and batch editing of Anime List items
+- New feature: Ability to add, remove and reorder Anime List columns
+- Added support for Anime Sols, Plex Web App and Wakanim as streaming media providers.
+- Added support for Windows 10.
+- Added a new default torrent filter that selects airing anime in plan-to-watch.
+- Removed AnimeSuki from default RSS feeds.
+- Improved startup performance.
+- Improved performance of scan available episodes feature.
+- Decreased memory consumption of anime database.
+- "Ignore files outside of library folders" option now works with most media players.
+- Taiga now provides more accurate suggestions when an episode is not identified.
+- Taiga now ignores filenames with certain keywords (e.g. "ED", "OP").
+- Taiga now makes use of parent directories while trying to identify a file.
+- Taiga now plays the first episode of a completed series when asked to play the next episode.
+- Taiga can now handle the case where fansub groups continue numbering their releases from the previous season.
+- Web browser detection no longer requires the browser to use English language setting.
+- Added an option to display highlighted anime on top of Anime List.
+- Added options to toggle media detection.
+- Added options to determine the sort context and order of torrent download queue.
+- Added advanced settings, and moved some options to this page.
+- Removed context-help button from Settings dialog.
+- Added shortcut keys for the most commonly used features.
+- Added shortcut keys for the main menubar.
+- Added a menu item to play the next episode of the last watched anime.
+- Renamed "root folders" to "library folders".
+- Taiga no longer displays error messages when automatically checking for application updates.
+- Added optional "Average Score" and "Last Updated" columns to Anime List.
+- Added tooltip texts for Anime List icons.
+- Anime List progress bars are now hidden when the column is too small.
+- Key presses on Anime List are now forwarded to the filter box.
+- Anime List filtering now requires at least two characters.
+- Taiga now asks for confirmation before clearing the entire history.
+- History list's first column is no longer sized automatically.
+- Allowed multiple selection of list items on Search and Seasons pages.
+- Added the ability to Shift-click to select/deselect sequential torrents.
+- Added "Release date" column to Torrents page.
+- Torrents page now displays current hostname while checking new releases.
+- Added descriptions to script variables menu.
+- Re-added date picker to Anime Information dialog.
+- Lots of minor tweaks throughout the entire user interface
+- Fixed a bug where anime database got corrupted after changing the active service.
+- Fixed a bug where last-aired episode number of finished-airing anime was not set properly.
+- Fixed a bug where outdated English titles were displayed for Hummingbird.
+- Fixed a bug where side panel didn't allow navigating up with arrow keys.
+- Fixed a bug where taskbar progress remained indeterminate.
+- Fixed a bug where torrent filters page of Settings dialog was not initialized properly.
+- Fixed a bug where "start minimized" setting did not work properly.
+- Fixed a bug where Now Playing page didn't reset properly.
+- Fixed a bug which caused Anime List to lose focus unexpectedly.
+- Fixed default sort orders of Search and Torrents list columns.
+- Fixed episode number and sort order of batch releases in Torrents page.
+- Fixed text selection in Edit Format dialog.
+
 ## v1.1.11 (2015-01-05)
 - Added Winter 2015 anime season data.
 - Added support for Kodi (XBMC).
