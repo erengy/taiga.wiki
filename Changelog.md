@@ -3,7 +3,7 @@
 - New feature: Multiple selection and batch editing of Anime List items
 - New feature: Ability to add, remove and reorder Anime List columns
 - Added support for Anime Sols, Plex Web App and Wakanim as streaming media providers.
-- Added support for Windows 10.
+- Added support for Windows 10, removed support for Windows XP.
 - Added a new default torrent filter that selects airing anime in plan-to-watch.
 - Removed AnimeSuki from default RSS feeds.
 - Improved startup performance.
@@ -11,6 +11,7 @@
 - Decreased memory consumption of anime database.
 - "Ignore files outside of library folders" option now works with most media players.
 - Taiga now provides more accurate suggestions when an episode is not identified.
+- Taiga now deletes an entry from its local database if the anime no longer exists in the remote one.
 - Taiga now ignores filenames with certain keywords (e.g. "ED", "OP").
 - Taiga now makes use of parent directories while trying to identify a file.
 - Taiga now plays the first episode of a completed series when asked to play the next episode.
@@ -49,8 +50,10 @@
 - Fixed a bug where "start minimized" setting did not work properly.
 - Fixed a bug where Now Playing page didn't reset properly.
 - Fixed a bug which caused Anime List to lose focus unexpectedly.
+- Fixed a bug which caused Taiga to crash on exit when there's an open HTTP connection.
 - Fixed default sort orders of Search and Torrents list columns.
 - Fixed episode number and sort order of batch releases in Torrents page.
+- Fixed KMPlayer detection.
 - Fixed text selection in Edit Format dialog.
 
 ## v1.1.11 (2015-01-05)
