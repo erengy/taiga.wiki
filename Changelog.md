@@ -1,4 +1,4 @@
-## 1.2.0-beta2 (2015-04-05)
+## v1.2.0-beta2 (2015-04-05)
 - Added Spring 2015 season data.
 - Updated Winter 2015 season data.
 - Improved anime recognition in certain circumstances.
