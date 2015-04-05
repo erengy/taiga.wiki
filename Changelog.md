@@ -1,3 +1,22 @@
+## 1.2.0-beta2 (2015-04-05)
+- Added Spring 2015 season data.
+- Updated Winter 2015 season data.
+- Improved anime recognition in certain circumstances.
+- Updated anime relations for episode redirection (e.g. FSN UBW S2).
+- Fixed a bug where Taiga did not ignore invalid anime types and file extensions.
+- Fixed a bug where the next episode path became invalid after removing a related history item.
+- Fixed a bug where streaming media detection did not work as intended.
+- Another attempt at fixing KMPlayer detection...
+- Limited the number of entries displayed on delete-anime confirmation dialog.
+- First section of Now Playing page now displays an anime only if the next episode is available in library folders.
+- Dropped titles are no longer displayed at Now Playing page.
+- Series at the bottom sections of Now Playing page are now clickable and listed horizontally.
+- Fixed a bug where Taiga's main window was not positioned as intended at startup.
+- Fixed a bug where empty items were listed on Now Playing page.
+- Fixed a bug where middle-clicking on Anime List did not work as intended.
+- Fixed a bug where Anime List column order got mixed up with hidden columns.
+- Fixed a bug where dragging an Anime List column into same position caused it to disappear.
+
 ## v1.2.0-beta (2015-03-22)
 - New feature: Improved anime recognition
 - New feature: Multiple selection and batch editing of Anime List items
