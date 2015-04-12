@@ -1,3 +1,21 @@
+## v1.2.0-beta3 (2015-04-12)
+- Improved recognition of similar anime titles, OVAs and specials.
+- Continue Watching section of Now Playing page now only displays Currently Watching anime.
+- Other sections of Now Playing page now only displays Plan to Watch anime.
+- Disabled certain menu items on Torrents list for unidentified files.
+- Taiga no longer switches current Anime List tab after adding a new anime to list.
+- Taiga no longer changes current Anime List view when the relevant item is already visible.
+- Fixed "1 episodes" phrase on Now Playing page.
+- Fixed a bug where batch releases without an episode range were not identified.
+- Fixed a bug where series with unknown episode count could not be redirected.
+- Fixed a bug where trying to play an episode of an anime with unknown episode count did not work properly.
+- Fixed a bug where random numbers in a filename were identified as the episode number.
+- Fixed a bug where episode number was not set after linking an episode to an anime.
+- Fixed a bug where files with an invalid extension or path were not ignored.
+- Fixed a bug where main window lost focus after Anime Information dialog is closed.
+- Fixed a bug where Now Playing page was not reset after an anime is deleted.
+- Fixed a bug where main menu was not displayed properly on a secondary monitor.
+
 ## v1.2.0-beta2 (2015-04-05)
 - Added Spring 2015 season data.
 - Updated Winter 2015 season data.
