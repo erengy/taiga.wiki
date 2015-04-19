@@ -1,7 +1,20 @@
+## v1.2.0 (2015-04-19)
+- Version 1.2 is now out of beta!
+- Added an advanced option to disable parent directory lookup.
+- Suppressed "There is no disk in the drive" error messages while checking anime folders.
+- Anime relations are now automatically updated after a manual version check.
+- Anime title and filename columns of Torrents list are no longer automatically resized.
+- Fixed focus change after Anime Information dialog is closed.
+- Fixed a bug where alternative titles were ignored.
+- Fixed a bug which caused a crash when a redirected anime ID was not available in the database.
+- Fixed a bug where parent directories were not taken into account while searching library folders.
+- Fixed a bug where torrent names were checked for parent directories.
+- Fixed a bug where last updated values for Hummingbird were not parsed properly.
+
 ## v1.2.0-beta3 (2015-04-12)
 - Improved recognition of similar anime titles, OVAs and specials.
 - Continue Watching section of Now Playing page now only displays Currently Watching anime.
-- Other sections of Now Playing page now only displays Plan to Watch anime.
+- Other sections of Now Playing page now only display Plan to Watch anime.
 - Disabled certain menu items on Torrents list for unidentified files.
 - Taiga no longer switches current Anime List tab after adding a new anime to list.
 - Taiga no longer changes current Anime List view when the relevant item is already visible.
