@@ -19,7 +19,7 @@ There are at least two ways to enable debug mode:
 
 If you're going to share your `Taiga.log` with someone else, please be aware that the file may include sensitive information.
 
-- For Hummingbird, look up `/authenticate` URLs
+- For Hummingbird, look up lines with `=> Send data | password`
 - For MyAnimeList and Twitter, look up `Authorization` headers
 
 To be extra safe, send the file via an email or a private message, rather than posting it to a public place.
