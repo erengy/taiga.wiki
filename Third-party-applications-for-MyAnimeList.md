@@ -26,6 +26,8 @@ Name | Status | Developer | Open source | Platform
 [iMAL](http://myanimelist.net/forum/?topicid=517387) | Active | [IATGOF](http://myanimelist.net/profile/IATGOF) | No | iOS
 [MAL for Android](http://myanimelist.net/forum/?topicid=252107) | Active | [riotopsys](http://myanimelist.net/profile/riotopsys) | [Yes](http://github.com/riotopsys/malforandroid2) | Android
 [Pocket MAL](http://play.google.com/store/apps/details?id=com.g.pocketmal) | Active | [G-Lodan](http://myanimelist.net/profile/G-Lodan) | No | Android
+[animaDb](http://www.windowsphone.com/en-us/store/app/animadb/12bf3b5a-5256-42cd-90e4-be556b01ec63) | Stalled *(since 2013-10-18)* | [azzyzx](http://myanimelist.net/profile/azzyzx) | No | Windows Phone
+[Anime List](http://www.windowsphone.com/en-us/store/app/anime-list/cbe67970-5bae-4586-961d-3c3349ba84fe) | Stalled *(since 2014-10-20)* | [LeviH](http://myanimelist.net/profile/LeviH) | No | Windows Phone
 [MALicious](http://myanimelist.net/forum/?topicid=477837) | Stalled *(since 2012-10-29)* | [brass2themax](http://myanimelist.net/profile/brass2themax) | No | Android
 [MALO](http://play.google.com/store/apps/details?id=com.malo.activity) | Stalled *(since 2011-07-08)* | ? | No | Android
 [Momo MAL Client](http://play.google.com/store/apps/details?id=net.momo.mal) | Stalled *(since 2013-05-14)* | ? | No | Android
