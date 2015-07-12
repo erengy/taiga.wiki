@@ -1,3 +1,36 @@
+## v1.2.1 (2015-07-12)
+- Added Summer 2015 anime season data.
+- Added back the context menu item to remove anime from list.
+- Added an option to go to Now Playing when the file is not recognized.
+- Improved categorization of torrents.
+- Improved display on high-DPI settings.
+- Improved fansub group setting via Anime Information dialog.
+- Improved recognition of filenames in certain cases.
+- Eliminated some unnecessary error logs.
+- Quick key access on Anime List is back; keys are no longer redirected to the search box.
+- It is now possible to change the order of the airing status column of Anime List.
+- Taiga now allows more MIME types while validating torrents.
+- Private list entries are now displayed for Hummingbird.
+- Romanized titles (rather than canonical ones) are now the default for Hummingbird.
+- List status is now automatically changed when an anime is set as rewatching for Hummingbird.
+- Manually changing the episode number no longer moves the anime to Currently Watching.
+- Fixed a crash that occurred when a deleted anime was in the update queue.
+- Fixed a crash that occurred when Hummingbird returned an unexpected response.
+- Fixed a bug where Anime Information dialog wasn't closed properly after anime deletion.
+- Fixed a bug where episode count values were not updated properly.
+- Fixed a bug where files on network shares were not ignored.
+- Fixed a bug where invalid file extensions were not ignored in all media detection methods.
+- Fixed a bug where media player detection didn't work as intended.
+- Fixed a bug where score box wasn't drawn when progress column was hidden.
+- Fixed a bug where some History items disappeared after a crash.
+- Fixed a bug where Taiga failed to ignore filenames with multiple anime types.
+- Fixed a bug where the user could add anime to a blank account.
+- Fixed a bug where title similarity scores were not cleared properly.
+- Fixed a bug where torrent filter export feature produced invalid strings.
+- Fixed a rare but major memory leak.
+- Fixed detection of VLC nightly builds.
+- Fixed parsing of MyAnimeList's invalid anime ID response.
+
 ## v1.2.0 (2015-04-19)
 - Version 1.2 is now out of beta!
 - Added an advanced option to disable parent directory lookup.
