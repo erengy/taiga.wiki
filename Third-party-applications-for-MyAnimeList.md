@@ -35,6 +35,7 @@ Name | Status | Developer | Open source | Platform
 [MyAnimeList Client](http://play.google.com/store/apps/details?id=com.bakateam.malclient) | Stalled *(since 2013-07-08)* | ? | No | Android
 [Pocket-MAL](http://myanimelist.net/forum/?topicid=254715) | Stalled *(since 2012-07-31)* | [euks](http://myanimelist.net/profile/euks) | No | iOS
 [Sugoi for MyAnimeList](http://myanimelist.net/forum/?topicid=479599) | Stalled *(since 2013-03-12)* | [Richirudo](http://myanimelist.net/profile/Richirudo) | No | iOS
+[Anime Trakr](https://itunes.apple.com/gb/app/anime-trakr-track-shows-episodes/id590452826?mt=8) | Active | [Paul Chavarria] | No | iOS
 
 ### Web services
 
