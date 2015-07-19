@@ -22,7 +22,7 @@ Name | Status | Developer | Open source | Platform
 -----|--------|-----------|-------------|---------
 [AniList](http://myanimelist.net/forum/?topicid=690809) | Active | [SpacePyro](http://myanimelist.net/profile/SpacePyro) | [Yes](http://github.com/croberts22/MyAniList) | iOS
 [AnimuPlyr](http://myanimelist.net/clubs.php?cid=63389) | Active | [JankenStudios](http://myanimelist.net/profile/JankenStudios) | No | iOS
-[Atarashii!](http://myanimelist.net/forum/?topicid=427643) | Active | [AnimaSA](http://myanimelist.net/profile/AnimaSA) | [Yes](http://github.com/AnimaSA/Atarashii) | Android
+[Atarashii!](http://atarashiiapp.com/) | Active | [Ratan12](http://myanimelist.net/profile/ratan12) | [Yes](https://github.com/AnimeNeko/Atarashii) | Android
 [iMAL](http://myanimelist.net/forum/?topicid=517387) | Active | [IATGOF](http://myanimelist.net/profile/IATGOF) | No | iOS
 [Pocket MAL](http://play.google.com/store/apps/details?id=com.g.pocketmal) | Active | [G-Lodan](http://myanimelist.net/profile/G-Lodan) | No | Android
 [animaDb](http://www.windowsphone.com/en-us/store/app/animadb/12bf3b5a-5256-42cd-90e4-be556b01ec63) | Stalled *(since 2013-10-18)* | [azzyzx](http://myanimelist.net/profile/azzyzx) | No | Windows Phone
