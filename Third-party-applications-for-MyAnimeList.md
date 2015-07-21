@@ -25,6 +25,7 @@ Name | Status | Developer | Open source | Platform
 [Atarashii!](http://atarashiiapp.com/) | Active | [Ratan12](http://myanimelist.net/profile/ratan12) | [Yes](https://github.com/AnimeNeko/Atarashii) | Android
 [iMAL](http://myanimelist.net/forum/?topicid=517387) | Active | [IATGOF](http://myanimelist.net/profile/IATGOF) | No | iOS
 [Pocket MAL](http://play.google.com/store/apps/details?id=com.g.pocketmal) | Active | [G-Lodan](http://myanimelist.net/profile/G-Lodan) | No | Android
+[Anime Trakr](https://itunes.apple.com/gb/app/anime-trakr-track-shows-episodes/id590452826?mt=8) | Active | [Darkcirius](http://myanimelist.net/profile/darkcirius) | No | iOS
 [animaDb](http://www.windowsphone.com/en-us/store/app/animadb/12bf3b5a-5256-42cd-90e4-be556b01ec63) | Stalled *(since 2013-10-18)* | [azzyzx](http://myanimelist.net/profile/azzyzx) | No | Windows Phone
 [Anime List](http://www.windowsphone.com/en-us/store/app/anime-list/cbe67970-5bae-4586-961d-3c3349ba84fe) | Stalled *(since 2014-10-20)* | [LeviH](http://myanimelist.net/profile/LeviH) | No | Windows Phone
 [MAL for Android](http://myanimelist.net/forum/?topicid=252107) | Stalled *(2014-03-12)* | [riotopsys](http://myanimelist.net/profile/riotopsys) | [Yes](http://github.com/riotopsys/malforandroid2) | Android
@@ -35,7 +36,7 @@ Name | Status | Developer | Open source | Platform
 [MyAnimeList Client](http://play.google.com/store/apps/details?id=com.bakateam.malclient) | Stalled *(since 2013-07-08)* | ? | No | Android
 [Pocket-MAL](http://myanimelist.net/forum/?topicid=254715) | Stalled *(since 2012-07-31)* | [euks](http://myanimelist.net/profile/euks) | No | iOS
 [Sugoi for MyAnimeList](http://myanimelist.net/forum/?topicid=479599) | Stalled *(since 2013-03-12)* | [Richirudo](http://myanimelist.net/profile/Richirudo) | No | iOS
-[Anime Trakr](https://itunes.apple.com/gb/app/anime-trakr-track-shows-episodes/id590452826?mt=8) | Active | Paul Chavarria | No | iOS
+
 
 ### Web services
 
