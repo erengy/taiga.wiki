@@ -52,3 +52,4 @@ Name | Developer
 [MyAnimeGraph](http://myanimegraph.k.vu) | [packet](http://myanimelist.net/profile/packet)
 [MyAnimeList Unofficial API](http://myanimelist.net/clubs.php?cid=14973) | [chuyeow](http://myanimelist.net/profile/chuyeow)
 [Suggest Me Anime!](http://sma.keyanifans.com/v3/) | [are595](http://myanimelist.net/profile/are595)
+[BetterMyAnimeList](https://chrome.google.com/webstore/detail/bettermyanimelist/ajgdjkblmldgbpnhmidonolhokollgfa) | [romain2](http://myanimelist.net/profile/romain2)
