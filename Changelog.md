@@ -1,3 +1,20 @@
+## v1.2.2 (2015-08-10)
+- This release should suppress the recent list update error for MyAnimeList users.
+- Added preliminary support for magnet links to torrents.
+- Removed Anime Sols support, as the service closed down on 2015-05-01.
+- Reverted the behavior where manually changing the episode number of an anime did not set it as Completed.
+- Anime List progress bars now display aired and available episodes on a smaller bar below.
+- All available episodes are now displayed on progress bars, including the ones that have been watched.
+- Improved date-time display on Season and Last Updated list columns, with added tooltips.
+- Clarified wording of context menu items in Torrents page.
+- Fixed a bug where airing anime was moved to Completed after setting its episode number to 0.
+- Fixed a bug where long anime titles were not drawn properly in Seasons page.
+- Fixed a bug where directories with a season name were not identified correctly.
+- Fixed a bug where files on network shares were always ignored.
+- Fixed a bug where Taiga could not handle redirection to other releases by NyaaTorrents.
+- Fixed a bug where Taiga could not open .torrent files in uTorrent.
+- Fixed a bug where trying to write empty data to a file caused a crash.
+
 ## v1.2.1 (2015-07-12)
 - Added Summer 2015 anime season data.
 - Added back the context menu item to remove anime from list.
