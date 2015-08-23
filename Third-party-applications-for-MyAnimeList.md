@@ -8,6 +8,7 @@ Name | Status | Developer | Open source | Platform
 MyAnimelistRT | Active | [TocoToucan](http://myanimelist.net/profile/TocoToucan) | [Yes](https://bitbucket.org/TocoToucan/myanimelistrt) | Windows
 [Taiga](http://myanimelist.net/clubs.php?cid=21400) | Active | [erengy](http://myanimelist.net/profile/erengy) | [Yes](http://github.com/erengy/taiga) | Windows
 [Trackma](http://myanimelist.net/clubs.php?cid=35473) | Active | [z411](http://myanimelist.net/profile/z411) | [Yes](http://github.com/z411/trackma) | *nix
+[mal-gtk](https://github.com/talisein/mal-gtk)| Active | [talisein](http://myanimelist.net/profile/talisein) | [Yes](https://github.com/talisein/mal-gtk) | Linux
 [AniChou](http://myanimelist.net/clubs.php?cid=10642) | Stalled *(since 2009-04-25)* | [evilsage4](http://myanimelist.net/profile/evilsage4), [Necrotex](http://myanimelist.net/profile/Necrotex), [skriticos](http://myanimelist.net/profile/skriticos), [Wile](http://myanimelist.net/profile/Wile) | [Yes](http://github.com/skriticos/ac) | Linux
 [Beholder](http://myanimelist.net/clubs.php?cid=34644) | Stalled *(since 2013-08-06)* | [lainverse](http://myanimelist.net/profile/lainverse) | [Yes](http://launchpad.net/beholder) | Linux
 [iMAL](http://myanimelist.net/clubs.php?cid=9666) | Stalled *(since 2009-09-12)* | [pigoz](http://myanimelist.net/profile/pigoz) | [Yes](http://github.com/pigoz/imal) | Mac
