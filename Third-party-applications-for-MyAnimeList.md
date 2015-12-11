@@ -5,7 +5,7 @@ Name | Status | Developer | Open source | Platform
 [HAPU](http://myanimelist.net/clubs.php?cid=37723) | Active | [inket](http://myanimelist.net/profile/inket) | No | Mac
 [MAL Updater](http://myanimelist.net/clubs.php?cid=907) | Active | [Kotori](http://myanimelist.net/profile/Kotori) | No | Windows
 [MAL Updater OS X](http://myanimelist.net/clubs.php?cid=16059) | Active | [chikorita157](http://myanimelist.net/profile/chikorita157) | [Yes](http://github.com/chikorita157/malupdaterosx-cocoa) | Mac
-MyAnimelistRT | Active | [TocoToucan](http://myanimelist.net/profile/TocoToucan) | [Yes](https://bitbucket.org/TocoToucan/myanimelistrt) | Windows
+[MyAnimelistRT](https://www.microsoft.com/store/apps/9nblggh09hfg) | Active | [TocoToucan](http://myanimelist.net/profile/TocoToucan) | [Yes](https://bitbucket.org/TocoToucan/myanimelistrt) | Windows 10
 [Taiga](http://myanimelist.net/clubs.php?cid=21400) | Active | [erengy](http://myanimelist.net/profile/erengy) | [Yes](http://github.com/erengy/taiga) | Windows
 [Trackma](http://myanimelist.net/clubs.php?cid=35473) | Active | [z411](http://myanimelist.net/profile/z411) | [Yes](http://github.com/z411/trackma) | *nix
 [mal-gtk](https://github.com/talisein/mal-gtk)| Active | [talisein](http://myanimelist.net/profile/talisein) | [Yes](https://github.com/talisein/mal-gtk) | Linux
