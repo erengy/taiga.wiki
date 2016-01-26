@@ -1,3 +1,56 @@
+## v1.2.3 (2016-01-26)
+- Added Fall 2015 and Winter 2016 season data (apologies for the delay).
+- Added support for Baka MPlayer, Bomi Player and MPDN.
+- Added support for Deluge torrent client.
+- Added torrent filter element for anime tags.
+- Removed TokyoTosho from torrent search options (because Yahoo! Pipes shut down).
+- Updated external links (Mahou Showtime Schedule and The Fansub Wiki are no longer available).
+- Taiga is now able to retrieve latest anime relations with automatic updates.
+- Taiga is now able to retrieve new season data without an application update.
+- Fixed a bug where English titles were also added as synonyms.
+- Fixed a bug where episode availability was not reset after anime folder changes.
+- Fixed a bug where torrents with double quotes could not be saved.
+- MyAnimeList: Added a notice about not-approved anime.
+- MyAnimeList: Fixed a bug where invalid anime could not be deleted from local database.
+- Recognition: Made minor improvements throughout the engine.
+- Recognition: Taiga no longer requires a restart after removing an alternative title.
+- Recognition: Fixed a bug where list-update timer was not reset.
+- UI: Taiga now remembers the filter/search text for Anime List, Seasons and Torrents.
+- UI: You can now use Enter key on more pages to display anime information.
+- UI: Fixed the very large application icon at update dialog (you may be seeing it right now).
+- Anime Information: Initial focus is now given to the title to avoid accidentally adding the anime to list.
+- Anime Information: New anime is now added as plan-to-watch by default.
+- Anime Information: Improved alternative title display.
+- Anime Information: Fixed a bug where the first tab disappeared when Esc key was hit.
+- Anime List: Added a shortcut for opening the anime folder.
+- Anime List: Added an option to view the anime page on MAL/HB with double/middle click.
+- Anime List: Added context menu items for clearing dates in batch.
+- Anime List: Allowed incrementing/decrementing watched episodes with Ctrl+OEM-plus/minus-keys.
+- Anime List: Improved progress bar tooltips by indicating missing episodes.
+- Anime List: Fixed a bug where English titles were not included in filter results.
+- Anime List: Fixed a bug where highlighted anime were not displayed above others on startup.
+- Anime List: Fixed a bug where progress bars were drawn incorrectly while the header was being dragged.
+- Anime List: Fixed a bug where the current item was deselected after incrementing watched episodes.
+- Now Playing: Fixed a bug where recently watched episode count was not displayed.
+- Now Playing: Fixed a bug where rewatching anime was not displayed.
+- Seasons: Currently selected season is now indicated on the toolbar and the selection menu.
+- Seasons: Taiga now displays information tooltips when the list is viewed in Images mode.
+- Seasons: Taiga now displays the latest two seasons on top of the selection menu.
+- Seasons: Taiga now remembers the last selected season and view options.
+- Seasons: Fixed a bug where changing service did not refresh the page.
+- Seasons: Fixed a bug where grouping by airing status did not work as intended.
+- Settings: Fixed a bug where hidden windows had focus, causing accidental changes.
+- Statistics: Fixed a bug where watched episode count was miscalculated for rewatching anime.
+- Statistics: Fixed score distribution label for Hummingbird.
+- Torrents: Added context menu item to view torrent information page.
+- Torrents: Added non-filtered NyaaTorrents feed options for convenience.
+- Torrents: Allowed more MIME types for .torrent files.
+- Torrents: Improved batch release categorization.
+- Torrents: Release dates are now displayed using the local timezone.
+- Torrents: Volume numbers are now displayed properly.
+- Torrents: Fixed a bug where file sizes were not displayed properly for NyaaTorrents.
+- Torrents: Fixed a bug where Shift-click selected torrents in other groups.
+
 ## v1.2.2 (2015-08-10)
 - This release should suppress the recent list update error for MyAnimeList users.
 - Added preliminary support for magnet links to torrents.
