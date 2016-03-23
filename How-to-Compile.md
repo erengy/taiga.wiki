@@ -6,7 +6,7 @@ Visual Studio 2013 project file is located at `<taiga>\project\vs2013\`. You can
 
 To build the library:
 
-1. Get the most recent stable version of [libcurl](http://curl.haxx.se).
+1. Get the most recent stable version of [libcurl](http://curl.haxx.se)'s source code.
 2. Open *Visual Studio Command Prompt* and go to `<curl>\winbuild\`.
   - Alternatively, run `cmd.exe` normally and execute `vcvarsall.bat`. Example location: `C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\vcvarsall.bat`
 3. Run `nmake /f Makefile.vc mode=static RTLIBCFG=static VC=12`.
