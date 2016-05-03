@@ -5,6 +5,7 @@ Name | Status | Developer | Open source | Platform
 [HAPU](http://myanimelist.net/clubs.php?cid=37723) | Active | [inket](http://myanimelist.net/profile/inket) | No | Mac
 [MAL Updater](http://myanimelist.net/clubs.php?cid=907) | Active | [Kotori](http://myanimelist.net/profile/Kotori) | No | Windows
 [MAL Updater OS X](http://myanimelist.net/clubs.php?cid=16059) | Active | [chikorita157](http://myanimelist.net/profile/chikorita157) | [Yes](http://github.com/chikorita157/malupdaterosx-cocoa) | Mac
+[MALClient](https://www.microsoft.com/store/apps/9nblggh5f3bl) | Active | [Drutol](http://myanimelist.net/profile/Drutol) | [Yes](https://github.com/Mordonus/MALClient) | Windows 10
 [MyAnimelistRT](https://www.microsoft.com/store/apps/9nblggh09hfg) | Active | [TocoToucan](http://myanimelist.net/profile/TocoToucan) | [Yes](https://bitbucket.org/TocoToucan/myanimelistrt) | Windows 10
 [Taiga](http://myanimelist.net/clubs.php?cid=21400) | Active | [erengy](http://myanimelist.net/profile/erengy) | [Yes](http://github.com/erengy/taiga) | Windows
 [Trackma](http://myanimelist.net/clubs.php?cid=35473) | Active | [z411](http://myanimelist.net/profile/z411) | [Yes](http://github.com/z411/trackma) | *nix
@@ -27,6 +28,7 @@ Name | Status | Developer | Open source | Platform
 [iMAL](http://myanimelist.net/forum/?topicid=517387) | Active | [IATGOF](http://myanimelist.net/profile/IATGOF) | No | iOS
 [Pocket MAL](http://play.google.com/store/apps/details?id=com.g.pocketmal) | Active | [G-Lodan](http://myanimelist.net/profile/G-Lodan) | No | Android
 [Anime Trakr](https://itunes.apple.com/gb/app/anime-trakr-track-shows-episodes/id590452826?mt=8) | Active | [Darkcirius](http://myanimelist.net/profile/darkcirius) | No | iOS
+[MALClient](https://www.microsoft.com/store/apps/9nblggh5f3bl) | Active | [Drutol](http://myanimelist.net/profile/Drutol) | [Yes](https://github.com/Mordonus/MALClient) | Windows 10 Mobile
 [animaDb](http://www.windowsphone.com/en-us/store/app/animadb/12bf3b5a-5256-42cd-90e4-be556b01ec63) | Stalled *(since 2013-10-18)* | [azzyzx](http://myanimelist.net/profile/azzyzx) | No | Windows Phone
 [Anime List](http://www.windowsphone.com/en-us/store/app/anime-list/cbe67970-5bae-4586-961d-3c3349ba84fe) | Stalled *(since 2014-10-20)* | [LeviH](http://myanimelist.net/profile/LeviH) | No | Windows Phone
 [MAL for Android](http://myanimelist.net/forum/?topicid=252107) | Stalled *(2014-03-12)* | [riotopsys](http://myanimelist.net/profile/riotopsys) | [Yes](http://github.com/riotopsys/malforandroid2) | Android
