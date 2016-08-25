@@ -12,7 +12,7 @@ While I do have high standards, you don't need to be an expert in order to contr
 - Don't overthink as I do, though. It's bad for your health.
 - Feel free to ask about anything!
 
-In terms of code style, Taiga follows Google's [C++ Style Guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml), for the most part. Some rules are bent depending on the situation or my personal preference. The key points are consistency and clarity.
+In terms of code style, Taiga follows Google's [C++ Style Guide](https://google.github.io/styleguide/cppguide.html), for the most part. Some rules are bent depending on the situation or my personal preference. The key points are consistency and clarity.
 
 You should know that it's okay even if you don't write a single line of code, or write pseudocode to convey an idea. The most important thing is the design of your solution, rather than its representation in a certain language.
 
