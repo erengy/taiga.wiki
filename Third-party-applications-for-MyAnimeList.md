@@ -50,9 +50,10 @@ Name | Developer
 [AnimeAdvice.me](http://animeadvice.me) | [overmes](https://myanimelist.net/profile/overmes)
 [AnimeCF](http://animecf.com) | [jcp](https://myanimelist.net/profile/jcp)
 [Atarashii MAL API](https://bitbucket.org/ratan12/atarashii-api) | [Ratan12](https://myanimelist.net/profile/Ratan12), [motokochan](https://myanimelist.net/profile/motokochan)
+[BetterMyAnimeList](https://myanimelist.net/clubs.php?cid=68153) | [romain2](https://myanimelist.net/profile/romain2)
 [hinatachan](http://hinata.taigaforum.com) | ?
 [MALgraph](https://myanimelist.net/clubs.php?cid=30017) | [fri](https://myanimelist.net/profile/fri), [rr-](https://myanimelist.net/profile/rr-)
+[MALstats](https://myanimelist.net/clubs.php?cid=71458) | [_North](https://myanimelist.net/profile/_North)
 [MyAnimeGraph](http://myanimegraph.k.vu) | [packet](https://myanimelist.net/profile/packet)
 [MyAnimeList Unofficial API](https://myanimelist.net/clubs.php?cid=14973) | [chuyeow](https://myanimelist.net/profile/chuyeow)
 [Suggest Me Anime!](http://sma.keyanifans.com/v3/) | [are595](https://myanimelist.net/profile/are595)
-[BetterMyAnimeList](https://myanimelist.net/clubs.php?cid=68153) | [romain2](https://myanimelist.net/profile/romain2)
