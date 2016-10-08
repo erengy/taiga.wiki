@@ -1,3 +1,31 @@
+## v1.2.4 (2016-10-08)
+- Added Fall 2016 season data.
+- Added support for WebTorrent (as a media player).
+- Improved handling of daylight saving time.
+- Improved handling of protocol-relative URLs.
+- Allowed invalid MIME types for torrents when Content-Disposition field is present.
+- Removed redirection from deluge.exe to deluge-console.exe.
+- Taiga now uses HTTPS connections with MyAnimeList (and anywhere else, where possible).
+- Taiga now logs application updates.
+- Taiga is now compiled with Visual Studio 2015.
+- Fixed a bug where running Dropbox caused Taiga to freeze.
+- Fixed a bug where filenames with "$" caused a freeze.
+- Fixed a bug where parsing empty HTTP header values caused a crash.
+- Fixed a bug where "%folder%" variable was not unescaped properly.
+- Fixed a bug where torrent download path was not escaped properly.
+- Fixed estimation for anime with unknown episodes.
+- Recognition: Improved parsing of directory names.
+- Recognition: Fixed detection of VLC with a skin.
+- Recognition: Fixed detection of Opera browser.
+- Recognition: Fixed detection of DAISUKI and VIZ streams.
+- Anime Information: Removed date limits.
+- Anime List: Added Reddit search to context menu.
+- Anime List: Fixed a bug where buttons were drawn at incorrect positions.
+- Anime List: The list is now re-sorted by Last Updated column when necessary.
+- Now Playing: Added info links after anime titles.
+- Statistics: Added "Time to complete" (displays approximately how much time you need to watch all remaining episodes in your list, except for dropped anime).
+- Update: Added a notification for anime-relations updates.
+
 ## v1.2.3 (2016-01-26)
 - Added Fall 2015 and Winter 2016 season data (apologies for the delay).
 - Added support for Baka MPlayer, Bomi Player and MPDN.
