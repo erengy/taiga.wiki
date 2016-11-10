@@ -1,3 +1,14 @@
+## v1.2.5 (2016-11-11)
+- MyAnimeList: Handled the unannounced change in MAL API, which caused errors after adding anime to user's list.
+- Added an advanced setting to disable certificate revocation checks, for those who constantly get "SSL connect error".
+- Added a limit to HTTP redirections.
+- Added support for uppercase "URL" in "Refresh" HTTP header.
+- Removed Baka-Updates RSS feed, because it shut down.
+- Recognition: Fixed anime identification from mpv's window title.
+- UI: Taiga now displays a meaningful error if it cannot connect to a host (e.g. tokyotosho.info) because of Cloudflare DDoS protection.
+- Anime List: The list is now re-sorted by Progress and Score columns when necessary.
+- Anime List: Fixed a bug where the list was not filtered properly.
+
 ## v1.2.4 (2016-10-08)
 - Added Fall 2016 season data.
 - Added support for WebTorrent (as a media player).
