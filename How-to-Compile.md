@@ -1,5 +1,3 @@
-# How to Compile
-
 ## Set up your environment
 
 You need [Visual Studio Community 2015 with Update 3](https://www.visualstudio.com/downloads) or a later version to be able to compile Taiga. Older versions may not work due to lack of support for some C++ features.
