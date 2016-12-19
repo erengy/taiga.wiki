@@ -2,7 +2,6 @@
 
 Name | Status | Developer | Open source | Platform
 -----|--------|-----------|-------------|---------
-[HAPU](https://myanimelist.net/clubs.php?cid=37723) | Active | [inket](https://myanimelist.net/profile/inket) | No | Mac
 [MAL Updater](https://myanimelist.net/clubs.php?cid=907) | Active | [Kotori](https://myanimelist.net/profile/Kotori) | No | Windows
 [MAL Updater OS X](https://myanimelist.net/clubs.php?cid=16059) | Active | [chikorita157](https://myanimelist.net/profile/chikorita157) | [Yes](https://github.com/chikorita157/malupdaterosx-cocoa) | Mac
 [MALClient](https://www.microsoft.com/store/apps/9nblggh5f3bl) | Active | [Drutol](https://myanimelist.net/profile/Drutol) | [Yes](https://github.com/Mordonus/MALClient) | Windows 10
@@ -12,6 +11,7 @@ Name | Status | Developer | Open source | Platform
 [mal-gtk](https://github.com/talisein/mal-gtk)| Active | [talisein](https://myanimelist.net/profile/talisein) | [Yes](https://github.com/talisein/mal-gtk) | Linux
 [AniChou](https://myanimelist.net/clubs.php?cid=10642) | Stalled *(since 2009-04-25)* | [evilsage4](https://myanimelist.net/profile/evilsage4), [Necrotex](https://myanimelist.net/profile/Necrotex), [skriticos](https://myanimelist.net/profile/skriticos), [Wile](https://myanimelist.net/profile/Wile) | [Yes](https://github.com/skriticos/ac) | Linux
 [Beholder](https://myanimelist.net/clubs.php?cid=34644) | Stalled *(since 2013-08-06)* | [lainverse](https://myanimelist.net/profile/lainverse) | [Yes](https://launchpad.net/beholder) | Linux
+[HAPU](https://myanimelist.net/clubs.php?cid=37723) | Stalled *(since 2015-05-09)* | [inket](https://myanimelist.net/profile/inket) | No | Mac
 [iMAL](https://myanimelist.net/clubs.php?cid=9666) | Stalled *(since 2009-09-12)* | [pigoz](https://myanimelist.net/profile/pigoz) | [Yes](https://github.com/pigoz/imal) | Mac
 [Linux MAL Updater](https://myanimelist.net/clubs.php?cid=5693) | Stalled *(since 2009-03-18)* | [smileaf](https://myanimelist.net/profile/smileaf) | [Yes](http://fureloka.com/files/malu/malu-linux-0.6.3.tar.bz2) | Linux
 [MAL Client OS X](https://myanimelist.net/clubs.php?cid=16059) | Stalled *(since 2010-05-31)* | [chikorita157](https://myanimelist.net/profile/chikorita157) | [Yes](https://github.com/chikorita157/MAL-Client-OS-X) | Mac
@@ -23,7 +23,6 @@ Name | Status | Developer | Open source | Platform
 Name | Status | Developer | Open source | Platform
 -----|--------|-----------|-------------|---------
 [AniList](https://myanimelist.net/forum/?topicid=690809) | Active | [SpacePyro](https://myanimelist.net/profile/SpacePyro) | [Yes](https://github.com/croberts22/MyAniList) | iOS
-[AnimuPlyr](https://myanimelist.net/clubs.php?cid=63389) | Active | [JankenStudios](https://myanimelist.net/profile/JankenStudios) | No | iOS
 [Atarashii!](http://atarashiiapp.com) | Active | [Ratan12](https://myanimelist.net/profile/ratan12) | [Yes](https://github.com/AnimeNeko/Atarashii) | Android
 [iMAL](https://myanimelist.net/forum/?topicid=517387) | Active | [IATGOF](https://myanimelist.net/profile/IATGOF) | No | iOS
 [Pocket MAL](https://play.google.com/store/apps/details?id=com.g.pocketmal) | Active | [G-Lodan](https://myanimelist.net/profile/G-Lodan) | No | Android
@@ -31,7 +30,8 @@ Name | Status | Developer | Open source | Platform
 [MALClient](https://www.microsoft.com/store/apps/9nblggh5f3bl) | Active | [Drutol](https://myanimelist.net/profile/Drutol) | [Yes](https://github.com/Mordonus/MALClient) | Windows 10 Mobile
 [animaDb](https://www.windowsphone.com/en-us/store/app/animadb/12bf3b5a-5256-42cd-90e4-be556b01ec63) | Stalled *(since 2013-10-18)* | [azzyzx](https://myanimelist.net/profile/azzyzx) | No | Windows Phone
 [Anime List](https://www.windowsphone.com/en-us/store/app/anime-list/cbe67970-5bae-4586-961d-3c3349ba84fe) | Stalled *(since 2014-10-20)* | [LeviH](https://myanimelist.net/profile/LeviH) | No | Windows Phone
-[MAL for Android](https://myanimelist.net/forum/?topicid=252107) | Stalled *(2014-03-12)* | [riotopsys](https://myanimelist.net/profile/riotopsys) | [Yes](https://github.com/riotopsys/malforandroid2) | Android
+[AnimuPlyr](https://myanimelist.net/clubs.php?cid=63389) | Stalled *(since 2016-01-29)* | [JankenStudios](https://myanimelist.net/profile/JankenStudios) | No | iOS
+[MAL for Android](https://myanimelist.net/forum/?topicid=252107) | Stalled *(since 2014-03-12)* | [riotopsys](https://myanimelist.net/profile/riotopsys) | [Yes](https://github.com/riotopsys/malforandroid2) | Android
 [MALicious](https://myanimelist.net/forum/?topicid=477837) | Stalled *(since 2012-10-29)* | [brass2themax](https://myanimelist.net/profile/brass2themax) | No | Android
 [MALO](https://play.google.com/store/apps/details?id=com.malo.activity) | Stalled *(since 2011-07-08)* | ? | No | Android
 [Momo MAL Client](https://play.google.com/store/apps/details?id=net.momo.mal) | Stalled *(since 2013-05-14)* | ? | No | Android
@@ -39,7 +39,6 @@ Name | Status | Developer | Open source | Platform
 [MyAnimeList Client](https://play.google.com/store/apps/details?id=com.bakateam.malclient) | Stalled *(since 2013-07-08)* | ? | No | Android
 [Pocket-MAL](https://myanimelist.net/forum/?topicid=254715) | Stalled *(since 2012-07-31)* | [euks](https://myanimelist.net/profile/euks) | No | iOS
 [Sugoi for MyAnimeList](https://myanimelist.net/forum/?topicid=479599) | Stalled *(since 2013-03-12)* | [Richirudo](https://myanimelist.net/profile/Richirudo) | No | iOS
-
 
 ### Web services
 
