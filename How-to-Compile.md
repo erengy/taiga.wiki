@@ -14,7 +14,7 @@ git clone --recursive https://github.com/erengy/taiga.git
 
 ## Build dependencies
 
-Go to the `deps` directory and execute `build.bat`, providing an argument according to your Visual Studio version (`15` for VS2017, `14` for VS2015).
+Go to the `deps` directory and execute `build.bat`, providing an argument according to your Visual Studio version (`15` for VS2017, `14` for VS2015). You may leave out the version argument so that your Visual Studio installation is located automatically using [vswhere](https://github.com/Microsoft/vswhere/), if available.
 
 ```bat
 cd taiga\deps\
