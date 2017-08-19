@@ -2,6 +2,7 @@
 
 Name | Status | Developer | Open source | Platform
 -----|--------|-----------|-------------|---------
+[Cafeine](https://www.microsoft.com/store/apps/9ng9s7q4q65r)| Active | [Nexxkinn](https://myanimelist.net/profile/Nexxkinn) | No | Windows 10
 [MAL Library](https://github.com/Atelier-Shiori/MALLibrary) | Active | [chikorita157](https://myanimelist.net/profile/chikorita157) | [Yes](https://github.com/Atelier-Shiori/MALLibrary) | Mac
 [MAL Updater](https://myanimelist.net/clubs.php?cid=907) | Active | [Kotori](https://myanimelist.net/profile/Kotori) | No | Windows
 [MAL Updater OS X](https://myanimelist.net/clubs.php?cid=16059) | Active | [chikorita157](https://myanimelist.net/profile/chikorita157) | [Yes](https://github.com/chikorita157/malupdaterosx-cocoa) | Mac
