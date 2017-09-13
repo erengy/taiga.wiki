@@ -14,11 +14,10 @@ git clone --recursive https://github.com/erengy/taiga.git
 
 ## Build dependencies
 
-Go to the `deps` directory and execute `build.bat`, providing an argument according to your Visual Studio version (`15` for VS2017, `14` for VS2015). You may leave out the version argument so that your Visual Studio installation is located automatically using [vswhere](https://github.com/Microsoft/vswhere/), if available.
+Execute `deps\build.bat`, providing an argument according to your Visual Studio version (`15` for VS2017, `14` for VS2015). You may leave out the version argument so that your Visual Studio installation is located automatically using [vswhere](https://github.com/Microsoft/vswhere/), if available.
 
 ```bat
-cd taiga\deps\
-build.bat 15
+taiga\deps\build.bat 15
 ```
 
 ## Build Taiga
@@ -26,8 +25,7 @@ build.bat 15
 At this point, you can either open `project\vs2017\Taiga.sln` in Microsoft Visual Studio, or build Taiga from the command line:
 
 ```bat
-cd ..
-devenv project\vs2017\Taiga.sln /Build "Release|Win32"
+devenv taiga\project\vs2017\Taiga.sln /Build "Release|Win32"
 ```
 
 ## Build installer
@@ -35,5 +33,5 @@ devenv project\vs2017\Taiga.sln /Build "Release|Win32"
 Make sure you have [NSIS](http://nsis.sourceforge.net) installed, then call:
 
 ```bat
-"%ProgramFiles(x86)%\NSIS\makensis.exe" setup\Taiga.nsi
+"%ProgramFiles(x86)%\NSIS\makensis.exe" taiga\setup\Taiga.nsi
 ```
