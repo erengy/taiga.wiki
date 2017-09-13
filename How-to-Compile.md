@@ -23,4 +23,17 @@ build.bat 15
 
 ## Build Taiga
 
-Open `taiga\project\vs2017\Taiga.vcxproj` and build for Debug and Release configurations.
+At this point, you can either open `project\vs2017\Taiga.sln` in Microsoft Visual Studio, or build Taiga from the command line:
+
+```bat
+cd ..
+devenv project\vs2017\Taiga.sln /Build "Release|Win32"
+```
+
+## Build installer
+
+Make sure you have [NSIS](http://nsis.sourceforge.net) installed, then call:
+
+```bat
+"%ProgramFiles(x86)%\NSIS\makensis.exe" setup\Taiga.nsi
+```
