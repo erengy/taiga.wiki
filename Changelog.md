@@ -1,3 +1,46 @@
+## v1.3.0-beta (2017-09-20)
+- Added support for Kitsu (previously known as Hummingbird).
+- Added support for HIDIVE and VRV.
+- Added support for Transmission torrent client (via transmission-remote).
+- Improved media detection, fixed support for various media players.
+- Improved support for magnet links.
+- Updated default RSS feeds, survived Nyaapocalypse.
+- Updated default external links.
+- Allowed posting on first episode in default format string for Twitter.
+- Changed minimum estimated episode count from 13 to 12.
+- Anime list is now saved after an anime is deleted from database.
+- Feed archive is now saved after downloading or discarding a torrent.
+- Taiga now selects the next episode, if available, after opening anime folder.
+- Taiga is now compiled with Visual Studio 2017 in C++17 standard.
+- Fixed a bug where anime images were replaced with HTML documents.
+- Fixed a bug where custom HTTP methods were ignored.
+- Fixed a bug where invalid torrents were not removed from download queue.
+- Fixed a bug where failed season downloads caused an infinite loop.
+- Fixed a bug where rewatching status was not updated after completing a series.
+- Fixed a bug where single-episode anime showed up as airing.
+- Fixed a bug where Taiga could not read its files due to usernames with special characters.
+- Fixed a bug where Taiga crashed after synchronization.
+- Fixed a bug where URL query parameters were not decoded properly.
+- Fixed parsing of AnimeBytes feeds.
+- MyAnimeList: Renamed score description of "1" from "Unwatchable" to "Appalling".
+- MyAnimeList: Taiga now ignores the error on trying to add an anime already in list.
+- Recognition: Added support for custom Plex Web App domains.
+- Recognition: Changed media player detection interval to 3 seconds.
+- Recognition: Taiga now ignores some common default titles of web browsers.
+- Recognition: Fixed a bug where Kodi's "Allow remote control via HTTP" option caused Taiga to freeze.
+- UI: Fixed a bug where some text was invisible on certain Windows themes.
+- Now Playing: Page is now automatically refreshed when episode availability changes.
+- Now Playing: Fixed a bug where recently watched episodes were not calculated properly.
+- Anime Information: Removed thousands separator from episodes watched.
+- Anime List: Increased progress text width to fit 1000+ episodes.
+- Anime List: Fixed a bug where Last Updated column got stuck at 22 hours.
+- Anime List: Fixed a bug where missing episodes in progress tooltips were unavailable for OVAs.
+- Settings: Fixed a bug where certain pages were not being displayed.
+- Setup: Added components page to optionally disable shortcuts.
+- Torrents: Added seeders, leechers, downloads columns (currently only supported with Nyaa.si).
+- Torrents: Improved parsing of feed item descriptions.
+- Update: Added a notification for season data updates.
+
 ## v1.2.5 (2016-11-11)
 - MyAnimeList: Handled the unannounced change in MAL API, which caused errors after adding anime to user's list.
 - Added an advanced setting to disable certificate revocation checks, for those who constantly get "SSL connect error".
