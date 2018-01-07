@@ -1,3 +1,25 @@
+## v1.3.0-beta.2 (2018-01-07)
+- Added support for AniList.
+- Added support for qBittorrent.
+- Removed support for DAISUKI.
+- Removed Haruhichan RSS feed.
+- Improved episode range assumption for batch releases.
+- Improved error handling for services.
+- Changed active Nyaa.se feeds to new defaults.
+- Prevented unnecessary "Reading list in compatibility mode" log messages.
+- Fixed a bug where filtering Anime List while synchronizing caused a crash.
+- MyAnimeList: Handled website login requirement (users are now required to have logged in via the website within the past 90 days).
+- MyAnimeList: Fixed a bug where anime titles displayed HTML entities.
+- Kitsu: Fixed a bug where invalid usernames caused a crash.
+- Kitsu: Fixed a bug where unexpected JSON objects caused a crash.
+- Kitsu: Taiga no longer requests synopses with library entries.
+- UI: Improved window snapping.
+- UI: Fixed a bug where airing status was mixed up in Edit Condition dialog.
+- UI: Fixed a bug where all files were hidden in Browse dialog.
+- UI: Fixed a bug where maximized windows were restored as normal.
+- Setup: Added version information.
+- Setup: Improved file compression.
+
 ## v1.3.0-beta (2017-09-20)
 - Added support for Kitsu (previously known as Hummingbird).
 - Added support for HIDIVE and VRV.
