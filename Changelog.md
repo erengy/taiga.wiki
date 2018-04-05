@@ -1,3 +1,35 @@
+## v1.3.0 (2018-04-05)
+- Added sharing to Discord.
+- Added support for Yahoo View.
+- AniList: Improved decoding of synopses.
+- AniList: Taiga now retrieves stylized titles.
+- Kitsu: Switched genres to categories.
+- Kitsu: Fixed a bug where user's rating system preference was ignored.
+- MyAnimeList: Improved decoding of synopses.
+- Recognition: Updated URL format for Plex Web App.
+- Recognition: Taiga no longer ignores anime with unknown start date.
+- Recognition: Fixed fallback to window title for invalid files.
+- Recognition: Fixed HIDIVE detection.
+- UI: Disabled sound for informative notifications.
+- About: Added AniList thread link.
+- Anime Information: Changed score input to up-down control when necessary.
+- Anime List: Added AniList search to context menu.
+- Anime List: Added options to context menu for setting dates.
+- Anime List: Fixed Reddit episode discussion search.
+- Seasons: Fixed popularity order for AniList.
+- Seasons: Fixed a bug where an extra empty line was displayed.
+- Seasons: Fixed a bug where invalid items were displayed after first refresh.
+- Settings: Allowed using Delete key to remove library folders and torrent filters.
+- Settings: Renamed authorization button for AniList when a token is available.
+- Settings: Torrent filter list is no longer refreshed after removal.
+- Statistics: Fixed the decimal point of score statistics.
+- Torrents: Added file size element to filters.
+- Torrents: Added support for terabyte-sized torrents.
+- Torrents: Made file category element of filters consistent with the UI.
+- Torrents: Taiga can now parse the category from Anidex RSS item descriptions.
+- Update: Changed dialog title to "Software Update".
+- Log: Disabled warnings for empty anime type values.
+
 ## v1.3.0-beta.2 (2018-01-07)
 - Added support for AniList.
 - Added support for qBittorrent.
