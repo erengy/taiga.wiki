@@ -23,16 +23,16 @@ If you have significant experience in C++ and software design, I'd very much app
 
 ## Things to Come
 
-The immediate goal is to release v1.3 as soon as possible. Currently I'm waiting for [Kitsu](https://github.com/erengy/taiga/issues/341)'s API to stabilize, while trying to replace Taiga's media detection code with [Anisthesia](https://github.com/erengy/anisthesia). We will soon enter a beta period to iron out the kinks. No major changes will be made for a while.
+Since the release of v1.3, I'm fixing bugs and going through my backlog to implement minor features. Major changes are postponed until I start working on [v1.4](https://github.com/erengy/taiga/milestone/4) and finish refactoring the codebase.
 
 Apart from the occasional "bug fixes and minor improvements", my plan for the near future is to make Taiga more modular. This involves [conversion to standalone libraries](https://github.com/erengy/taiga/issues/316), changing the project architecture, refactoring the code and, possibly, designing a plugin system. Separation of concerns helps in many ways, and this is the current trend for Taiga.
 
 In general, improving core features takes priority over adding new ones. There are a few things that need mentioning specifically:
 
-- It'd be nice to support more services and reach out to more people, but I need to be wary of the maintenance cost. Currently the only candidate is [AniList](https://github.com/erengy/taiga/issues/62), which Taiga will most likely support as its third service.
+- It'd be nice to support more services and reach out to more people, but I need to be wary of the maintenance cost. Adding another service to Taiga is not among my short-term plans at the moment.
 - Synchronization with multiple services would be great, but it doesn't seem feasible (see the relevant section at the [FAQ page](http://taiga.moe/#support) for more information). It *is* possible, but I decided to avoid the complexity for the time being.
 - [Manga list support](https://github.com/erengy/taiga/issues/107) is one of the most requested features ever. However, Taiga's architecture is not ready to support multiple media types yet.
-- There are quite a number of features that we cannot add due to limitations of MyAnimeList API. [No improvements](https://myanimelist.net/forum/?topicid=1543851&show=100#msg47490483) are expected in near future, as they are still focused on the website. *Abandon all hope, ye who enter here.*
+- There are quite a number of features we cannot add due to limitations of MyAnimeList API. The situation will improve once their [new API](https://github.com/MyAnimeList/mal-api-docs) comes around.
 - Significant UI changes are postponed until v2.0. For now, I'm trying to separate UI code from application logic as much as possible. Ideally, Taiga should be able to run *without* a GUI in the future.
 
 For the long term, here are some of the things that need to be worked on:
