@@ -31,7 +31,7 @@ Name | Status | Developer | Open source | Platform
 [MALClient](https://www.microsoft.com/store/apps/9nblggh5f3bl) | Active | [Drutol](https://myanimelist.net/profile/Drutol) | [Yes](https://github.com/Mordonus/MALClient) | Android, Windows 10 Mobile
 [AnYme](https://github.com/zunjae/anyme) | Active | [ZUNJAE](https://myanimelist.net/profile/NOTZUNJAE) | No | Android
 [Kamuy](https://cyberneticlifeform.wixsite.com/cylonu87/kamuy) | Active | [Cylon-U87](https://myanimelist.net/profile/cylon_u87) | No | Android
-[Atarashii!](http://atarashiiapp.com) | Stalled *(since 2016-12-25)* | [Ratan12](https://myanimelist.net/profile/ratan12) | [Yes](https://github.com/AnimeNeko/Atarashii) | Android
+[Atarashii!](http://atarashiiapp.com) | Stalled *(since 2017-07-01)* | [Ratan12](https://myanimelist.net/profile/ratan12) | [Yes](https://github.com/AnimeNeko/Atarashii) | Android
 [animaDb](https://www.windowsphone.com/en-us/store/app/animadb/12bf3b5a-5256-42cd-90e4-be556b01ec63) | Stalled *(since 2013-10-18)* | [azzyzx](https://myanimelist.net/profile/azzyzx) | No | Windows Phone
 [Anime List](https://www.windowsphone.com/en-us/store/app/anime-list/cbe67970-5bae-4586-961d-3c3349ba84fe) | Stalled *(since 2014-10-20)* | [LeviH](https://myanimelist.net/profile/LeviH) | No | Windows Phone
 [AnimuPlyr](https://myanimelist.net/clubs.php?cid=63389) | Stalled *(since 2016-01-29)* | [JankenStudios](https://myanimelist.net/profile/JankenStudios) | No | iOS
