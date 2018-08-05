@@ -1,3 +1,55 @@
+## v1.3.1 (2018-08-05)
+- You can now export your anime list via Tools menu.
+- Taiga's website is now served over HTTPS.
+- Added support for Anime Digital Network and Funimation.
+- Added a scripting variable for anime season.
+- Changed the default service to AniList (only affects first-time users).
+- Improved episode number estimation.
+- Improved video resolution translation.
+- Fixed a bug where Taiga could not launch web pages.
+- Taiga now strips whitespace from formatted strings.
+- Taiga now uses safer Windows handles in file operations.
+- AniList: Fixed a bug where deleted list entries persisted.
+- AniList: Fixed a bug where entries hidden from status lists were not displayed.
+- AniList: Fixed score input for 10 Point Decimal system.
+- AniList: Taiga now retrieves anime studios.
+- Kitsu: Taiga now uses email address instead of username for authorization.
+- Kitsu: Taiga now shows display-name instead of username where appropriate.
+- MyAnimeList: Taiga now displays a better error message about API outage.
+- Discord: Added an option to hide username.
+- Recognition: Added more common suffixes for Chrome.
+- Recognition: Fixed a bug where Episode 2 of certain series were identified as Season 2.
+- Recognition: Fixed a bug where files on NAS were ignored.
+- Recognition: Fixed Wakanim detection.
+- Recognition: Taiga now ignores invalid anime types on web browsers too.
+- Recognition: Taiga now prefers regular window titles in web browser detection.
+- UI: Clarified service change confirmation message.
+- UI: Titles are now displayed in preferred language where possible.
+- UI: Fixed a bug where notes could not be set for multiple anime.
+- About: Added link to Taiga's Discord server.
+- Anime List: Added columns for date started/completed.
+- Anime List: You can now copy selected anime titles with Ctrl+C.
+- Anime List: Fixed a bug where availability bar did not align with progress bar.
+- Anime List: Fixed AniList search URL in context menu.
+- Anime List: Introduced advanced search syntax.
+- Anime List: The list is now sorted by primary and secondary headers.
+- History: Added context menu item to clear the queue.
+- Seasons: Allowed opening web pages of multiple anime.
+- Settings: Added title language preference option.
+- Settings: Added a warning about MAL API.
+- Settings: Added a note about web browser language.
+- Settings: Added an advanced option for media player path.
+- Settings: Removed advanced options for HTTPS.
+- Settings: Fixed a bug where torrent filters were not deleted properly.
+- Settings: Allowed clearing torrent history.
+- Torrents: Added new default filter to discard torrents for dropped anime.
+- Torrents: Empty filter elements and values are now compared as string.
+- Torrents: Video resolution is now displayed before video keywords.
+- Torrents: Video resolution is now normalized.
+- Torrents: Allowed setting preferred video resolution via context menu.
+- Torrents: Taiga now displays a status message when a magnet link is found.
+- Setup: Changed the text at license page, because you don't have to "agree" to anything to use GPL'd software.
+
 ## v1.3.0 (2018-04-05)
 - Added sharing to Discord.
 - Added support for Yahoo View.
