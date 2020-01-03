@@ -30,6 +30,7 @@ Name | Status | Developer | Open source | Platform
 [iMAL](https://myanimelist.net/forum/?topicid=517387) | Active | [IATGOF](https://myanimelist.net/profile/IATGOF) | No | iOS
 [Kamuy](https://cyberneticlifeform.wixsite.com/cylonu87/kamuy) | Active | [Cylon-U87](https://myanimelist.net/profile/cylon_u87) | No | Android
 [MALClient](https://www.microsoft.com/store/apps/9nblggh5f3bl) | Active | [Drutol](https://myanimelist.net/profile/Drutol) | [Yes](https://github.com/Mordonus/MALClient) | Android, Windows 10 Mobile
+[MyMAL](https://myanimelist.net/forum/?topicid=1785580) | Active | [nameer94](https://myanimelist.net/profile/nameer94) | No | [Android](https://play.google.com/store/apps/details?id=com.shababcreative.mymal)
 [Pocket MAL](https://play.google.com/store/apps/details?id=com.g.pocketmal) | Active | [G-Lodan](https://myanimelist.net/profile/G-Lodan) | No | Android
 [Atarashii!](http://atarashiiapp.com) | Stalled *(since 2017-07-01)* | [Ratan12](https://myanimelist.net/profile/ratan12) | [Yes](https://github.com/AnimeNeko/Atarashii) | Android
 [AnimuPlyr](https://myanimelist.net/clubs.php?cid=63389) | Stalled *(since 2016-01-29)* | [JankenStudios](https://myanimelist.net/profile/JankenStudios) | No | iOS
