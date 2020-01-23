@@ -1,6 +1,6 @@
 ## Set up your environment
 
-You need [Visual Studio Community 2017](https://www.visualstudio.com/downloads/) or a later version to be able to compile Taiga. Older versions may not work due to lack of support for some C++ features.
+You need [Visual Studio 2019](https://www.visualstudio.com/downloads/) or a later version to compile Taiga. Older versions may not work due to lack of support for some C++ features.
 
 You also need `git` to be installed on your system and added to the `PATH` environment variable.
 
@@ -14,23 +14,23 @@ git clone --recursive https://github.com/erengy/taiga.git
 
 ## Build dependencies
 
-Execute `deps\build.bat`, providing an argument according to your Visual Studio version (`15` for VS2017, `14` for VS2015,`19` for VS2019). You may leave out the version argument so that your Visual Studio installation is located automatically using [vswhere](https://github.com/Microsoft/vswhere/), if available.
-
 ```bat
-taiga\deps\build.bat 15
+taiga\deps\build.bat
 ```
+
+Visual Studio installation is located automatically using [vswhere](https://github.com/Microsoft/vswhere/), if available. Alternatively, you can provide an argument to `build.bat` according to your Visual Studio version (`16` for VS2019, `15` for VS2017, `14` for VS2015).
 
 ## Build Taiga
 
-At this point, you can either open `project\vs2017\Taiga.sln` in Microsoft Visual Studio, or build Taiga from the command line:
+At this point, you can either open `project\vs2019\Taiga.sln` in Visual Studio, or build Taiga from the command line:
 
 ```bat
-devenv taiga\project\vs2017\Taiga.sln /Build "Release|Win32"
+devenv taiga\project\vs2019\Taiga.sln /Build "Release|Win32"
 ```
 
 ## Build installer
 
-Make sure you have [NSIS](http://nsis.sourceforge.net) installed, then call:
+Make sure you have [NSIS](https://nsis.sourceforge.io/) installed, then call:
 
 ```bat
 "%ProgramFiles(x86)%\NSIS\makensis.exe" taiga\setup\Taiga.nsi
