@@ -1,3 +1,36 @@
+## v1.4.0-beta (2020-??-??)
+- Added support for new MyAnimeList API.
+- Added support for Brave Browser, Microsoft Edge, KMPlayer 64X, mpv.net.
+- Added command-line option "verbose" in addition to "debug".
+- Added scripting variable for notes.
+- Removed support for Skype (because its Desktop API no longer works).
+- Dropped support for upgrading from versions below 1.3.0.
+- Improved error logging.
+- Improved HTTP connection pool.
+- Improved synopsis normalization.
+- Fixed a bug where some database fields could not be overwritten.
+- Application settings are no longer saved if unchanged.
+- Application settings are now backed up before read/write operations.
+- Taiga is now compiled with Visual Studio 2019.
+- Kitsu: Fixed client authentication.
+- Recognition: Fixed Crunchyroll and VRV detection.
+- Recognition: Fixed Opera detection.
+- Recognition: All files outside of library folders are now ignored when appropriate.
+- Recognition: Files are now scanned before subfolders.
+- UI: Preferred title language is now used in more contexts.
+- UI: Fixed a bug where error message was displayed on automatic update checks.
+- Anime List: Allowed starting new rewatches via context menu.
+- Anime List: Available episodes tooltip is now displayed for all statuses.
+- Anime List: Fixed a bug where timezone offset was added twice in tooltips.
+- Anime List: Fixed search URL for AniList.
+- Now Playing: Improved wording.
+- Now Playing: Continue Watching section is no longer limited to local history.
+- Seasons: Added season navigation buttons.
+- Settings: Added note about Kitsu profile URL.
+- Settings: Added advanced option for Discord application ID.
+- Settings: Added advanced option to specify download path for .torrent files.
+- Settings: Removed restore default settings feature.
+
 ## v1.3.1 (2018-08-05)
 - You can now export your anime list via Tools menu.
 - Taiga's website is now served over HTTPS.
