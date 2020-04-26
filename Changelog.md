@@ -11,6 +11,7 @@
 - Fixed a bug where some database fields could not be overwritten.
 - Application settings are no longer saved if unchanged.
 - Application settings are now backed up before read/write operations.
+- Last aired episode number and next episode time now persist between sessions.
 - Taiga is now compiled with Visual Studio 2019.
 - Kitsu: Fixed client authentication.
 - Recognition: Fixed Crunchyroll and VRV detection.
@@ -29,7 +30,10 @@
 - Settings: Added note about Kitsu profile URL.
 - Settings: Added advanced option for Discord application ID.
 - Settings: Added advanced option to specify download path for .torrent files.
+- Settings: Added reset buttons for format strings and torrent filters.
 - Settings: Removed restore default settings feature.
+- Settings: Moved cache page to Advanced section.
+- Torrents: Fixed comparison of filter condition values including variables.
 
 ## v1.3.1 (2018-08-05)
 - You can now export your anime list via Tools menu.
