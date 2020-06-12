@@ -1,38 +1,51 @@
-## v1.4.0-beta (2020-??-??)
-- Added support for new MyAnimeList API.
+## v1.4.0-beta (2020-06-??)
+- Added support for the new MyAnimeList API.
 - Added support for Brave Browser, Microsoft Edge, KMPlayer 64X, mpv.net.
 - Added command-line option "verbose" in addition to "debug".
 - Added scripting variable for notes.
 - Removed support for Skype (because its Desktop API no longer works).
 - Dropped support for upgrading from versions below 1.3.0.
+- Improved anime status calculation.
 - Improved error logging.
 - Improved HTTP connection pool.
+- Improved random episode selection.
 - Improved synopsis normalization.
+- Fixed a bug where partial dates were not being saved to local database.
 - Fixed a bug where some database fields could not be overwritten.
+- Fixed a bug where Taiga crashed when Discord screen sharing window is open.
+- Fixed a bug where the queue was modified while an update is in progress.
 - Application settings are no longer saved if unchanged.
 - Application settings are now backed up before read/write operations.
 - Last aired episode number and next episode time now persist between sessions.
 - Taiga is now compiled with Visual Studio 2019.
 - Kitsu: Fixed client authentication.
+- Kitsu: Made error message for profile URL more explicit.
 - Recognition: Fixed Crunchyroll and VRV detection.
 - Recognition: Fixed Opera detection.
 - Recognition: All files outside of library folders are now ignored when appropriate.
 - Recognition: Files are now scanned before subfolders.
+- UI: Episode number is now hidden from window title for single-episode anime.
 - UI: Preferred title language is now used in more contexts.
+- UI: Fixed a bug where a folder was open after saying anime folder is not found.
 - UI: Fixed a bug where error message was displayed on automatic update checks.
+- Anime List: Added YouTube search to context menu.
 - Anime List: Allowed starting new rewatches via context menu.
 - Anime List: Available episodes tooltip is now displayed for all statuses.
 - Anime List: Fixed a bug where timezone offset was added twice in tooltips.
 - Anime List: Fixed search URL for AniList.
 - Now Playing: Improved wording.
 - Now Playing: Continue Watching section is no longer limited to local history.
+- Seasons: Added counts to group headers.
 - Seasons: Added season navigation buttons.
+- Seasons: Moved not-in-list anime to the end when sorted by list status.
+- Seasons: Removed duplicate items.
 - Settings: Added note about Kitsu profile URL.
 - Settings: Added advanced option for Discord application ID.
 - Settings: Added advanced option to specify download path for .torrent files.
 - Settings: Added reset buttons for format strings and torrent filters.
 - Settings: Removed restore default settings feature.
 - Settings: Moved cache page to Advanced section.
+- Torrents: Whitespace in paths is now collapsed for better compatibility with clients.
 - Torrents: Fixed comparison of filter condition values including variables.
 
 ## v1.3.1 (2018-08-05)
