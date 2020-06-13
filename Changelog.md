@@ -1,3 +1,6 @@
+## v1.4.0-beta.2 (2020-06-13)
+- Fixed a bug where the installer could not find and close the running instance.
+
 ## v1.4.0-beta (2020-06-13)
 - Added support for the new MyAnimeList API.
 - Added support for Brave Browser, Microsoft Edge, KMPlayer 64X, mpv.net.
