@@ -1,4 +1,4 @@
-## v1.4.0-beta (2020-06-??)
+## v1.4.0-beta (2020-06-13)
 - Added support for the new MyAnimeList API.
 - Added support for Brave Browser, Microsoft Edge, KMPlayer 64X, mpv.net.
 - Added command-line option "verbose" in addition to "debug".
