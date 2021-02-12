@@ -18,14 +18,14 @@ git clone --recursive https://github.com/erengy/taiga.git
 taiga\deps\build.bat
 ```
 
-Visual Studio installation is located automatically using [vswhere](https://github.com/Microsoft/vswhere/), if available. Alternatively, you can provide an argument to `build.bat` according to your Visual Studio version (`16` for VS2019, `15` for VS2017, `14` for VS2015).
+Use `build.bat --help` to see available options.
 
 ## Build Taiga
 
 At this point, you can either open `project\vs2019\Taiga.sln` in Visual Studio, or build Taiga from the command line:
 
 ```bat
-devenv taiga\project\vs2019\Taiga.sln /Build "Release|Win32"
+devenv taiga\project\vs2019\Taiga.sln /Build "Release|x86"
 ```
 
 ## Build installer
