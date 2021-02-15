@@ -33,5 +33,5 @@ devenv taiga\project\vs2019\Taiga.sln /Build "Release|x86"
 Make sure you have [NSIS](https://nsis.sourceforge.io/) installed, then call:
 
 ```bat
-"%ProgramFiles(x86)%\NSIS\makensis.exe" taiga\setup\Taiga.nsi
+"%ProgramFiles(x86)%\NSIS\makensis.exe" /DMACHINE=x86 taiga\setup\Taiga.nsi
 ```
