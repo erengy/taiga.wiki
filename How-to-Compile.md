@@ -1,6 +1,6 @@
 ## Set up your environment
 
-You need [Visual Studio 2019](https://www.visualstudio.com/downloads/) or a later version to compile Taiga. Older versions may not work due to lack of support for some C++ features.
+You need [Visual Studio 2019](https://bit.ly/3JlvjQo) or a later version to compile Taiga. Older versions may not work due to lack of support for some C++ features.
 
 You also need `git` to be installed on your system and added to the `PATH` environment variable.
 
