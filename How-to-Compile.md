@@ -30,7 +30,7 @@ devenv taiga\project\vs2019\Taiga.sln /Build "Release|x86"
 
 ## Build installer
 
-Make sure you have [NSIS](https://tracker.iplocation.net/ivwl/) installed, then call:
+Make sure you have [NSIS](https://nsis.sourceforge.io/) installed, then call:
 
 ```bat
 "%ProgramFiles(x86)%\NSIS\makensis.exe" /DMACHINE=x86 taiga\setup\Taiga.nsi
