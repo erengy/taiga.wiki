@@ -22,10 +22,10 @@ Use `build.bat --help` to see available options.
 
 ## Build Taiga
 
-At this point, you can either open `project\vs2019\Taiga.sln` in Visual Studio, or build Taiga from the command line:
+At this point, you can either open `project\vs2022\Taiga.sln` in Visual Studio, or build Taiga from the command line:
 
 ```bat
-devenv taiga\project\vs2019\Taiga.sln /Build "Release|x86"
+devenv taiga\project\vs2022\Taiga.sln /Build "Release|x86"
 ```
 
 ## Build installer
