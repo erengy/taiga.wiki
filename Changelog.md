@@ -1,3 +1,54 @@
+## v1.4.0 (2022-11-02)
+- Added support for aria2 and PicoTorrent.
+- Added support for Bilibili and Jellyfin Web App.
+- Added support for GOM Player Plus.
+- Added experimental x64 and ARM64 build configurations.
+- Removed Crunchyroll and Funimation support, as it's no longer possible to detect the currently playing anime.
+- Decreased maximum HTTP redirects to avoid long redirect loops.
+- Enabled long-path awareness to avoid maximum path length limitation.
+- Private anime are no longer automatically shared.
+- TBA status is now considered not-yet-aired rather than unknown.
+- Taiga is now compiled with Visual Studio 2022.
+- Taiga now displays current service name in window title and icon tooltip when using multiple instances.
+- Fixed a bug where large files were ignored while scanning for available episodes.
+- Fixed a bug where last aired episode was set to an invalid number.
+- Fixed a bug where status was not checked properly after deleting an anime from list.
+- Fixed a bug where Taiga froze while parsing an invalid episode number.
+- Fixed parsing of RSS items with missing description elements.
+- Fixed XML encoding of exported filters.
+- AniList: Allowed exporting list as MyAnimeList XML.
+- AniList: Improved error message for expired tokens.
+- MyAnimeList: Removed support for tags in favor of notes.
+- Recognition: Allowed parsing version number in season-episode pattern.
+- Recognition: Improved parsing of 4-digit episode numbers.
+- Recognition: Improved recognition of split-cour anime.
+- Recognition: Fixed a bug where certain group tags were being parsed as episode number.
+- Recognition: Fixed Microsoft Edge, Mozilla Firefox and SMPlayer detection.
+- Discord: Added anime poster image instead of Taiga icon.
+- Discord: Added button to view anime page.
+- Discord: Added options to hide episode release group and elapsed time.
+- Twitter: Added advanced option to post status updates as a reply.
+- UI: Updated default external links.
+- About: Added donators list.
+- Anime Information: Allowed typing fractional scores.
+- Anime Information: HTML entities in anime synopses are now decoded.
+- Anime List: Added a way to invert selection via context menu.
+- Anime List: Added column for notes.
+- Anime List: Added episode duration and rewatch count to advanced search syntax.
+- Anime List: Right-aligned Last Updated column.
+- Anime List: Status bar now displays selected item count.
+- Seasons: Added trailer link to context menu for AniList and Kitsu.
+- Seasons: Changed markup text for empty seasons.
+- Seasons: Fixed markup text while drawing a selection box.
+- Settings: Replaced torrent filters list groups with a new column.
+- Settings: Fixed overlapping text after clearing cache.
+- Settings: Fixed torrent filters toolbar tooltips.
+- Torrents: Added support for AcgnX and Anime Tosho feeds.
+- Torrents: Enabled discard type option for preference filters.
+- Torrents: Improved handling of HTTP errors.
+- Torrents: Replaced filter for tags with notes.
+- Torrents: Replaced HorribleSubs with SubsPlease in default RSS feeds.
+
 ## v1.4.0-beta.2 (2020-06-13)
 - Fixed a bug where the installer could not find and close the running instance.
 
