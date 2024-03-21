@@ -1,3 +1,25 @@
+## v1.4.1 (2024-03-22)
+- Added support for LibreWolf.
+- Added support for Memento video player.
+- Added support for The Roku Channel and Tubi.
+- Improved Jellyfin Web App detection.
+- Removed HIDIVE support, as it's no longer possible to detect the currently playing anime.
+- Removed Twitter support due to API changes.
+- Fixed CVE-2023-38545 vulnerability (only affects SOCKS5 proxy users).
+- Fixed SEC_E_DECRYPT_FAILURE error.
+- Recognition: Improved identification for "Cour 2" anime titles.
+- Recognition: Improved parsing for audio, video and subtitle keywords.
+- AniList: Improved the error message for DDoS protection.
+- MyAnimeList: Added support for CM, PV and TV Special anime types (all mapped to Special).
+- MyAnimeList: Fixed notes encoding.
+- Anime Information: Allowed editing times rewatched.
+- Anime List: Next episode tooltip is no longer displayed if the anime has finished airing.
+- Seasons: Allowed middle clicking to view anime page.
+- Seasons: Taiga now uses all titles while filtering the list.
+- Settings: Changed default torrent application to qBittorrent.
+- Settings: Updated default torrent filter for high-resolution files.
+- Settings: Updated note about Discord options.
+
 ## v1.4.0 (2022-11-02)
 - Added support for aria2 and PicoTorrent.
 - Added support for Bilibili and Jellyfin Web App.
