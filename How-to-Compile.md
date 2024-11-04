@@ -1,37 +1,41 @@
+These instructions are for v2, which is currently in development. See [early revisions](https://github.com/erengy/taiga/wiki/How-to-Compile/34ab9a2f6d8f3a9a8da9dca2a113626d3032cfb3) for building v1.
+
 ## Set up your environment
 
-You need [Visual Studio 2022](https://www.visualstudio.com/downloads/) or a later version to compile Taiga. Older versions may not work due to lack of support for some C++ features.
+Dependencies:
+
+- `CMake >= 3.21`
+- `MSVC >= 19` (or another compiler with C++23 support)
+- `Qt >= 6.8`
+
+### Windows
+
+Download [Visual Studio 2022](https://visualstudio.microsoft.com/downloads/) to install the latest MSVC compiler and Windows 11 SDK.
+
+Install Qt using the [official installer](https://www.qt.io/download-dev) (requires an account) or [aqt](https://github.com/miurahr/aqtinstall). Make sure `%QTDIR%` environment variable points to your installation.
 
 You also need `git` to be installed on your system and added to the `PATH` environment variable.
 
 ## Get the source code
 
-Clone Taiga and its submodules. This may take a while.
-
 ```bat
 git clone --recursive https://github.com/erengy/taiga.git
+cd taiga
 ```
 
-## Build dependencies
+## Configure and build
 
 ```bat
-taiga\deps\build.bat
+cmake -B build/msvc-x64 -DCMAKE_BUILD_TYPE=msvc-x64-release
+cmake --build build/msvc-x64 --config RelWithDebInfo --target taiga
 ```
 
-Use `build.bat --help` to see available options.
+Use `cmake --list-presets` or `cmake --build --list-presets` to see available presets.
 
-## Build Taiga
+## Deploy
 
-At this point, you can either open `project\vs2022\Taiga.sln` in Visual Studio, or build Taiga from the command line:
-
-```bat
-devenv taiga\project\vs2022\Taiga.sln /Build "Release|x86"
-```
-
-## Build installer
-
-Make sure you have [NSIS](https://nsis.sourceforge.io/) installed, then call:
+Use [`windeployqt`](https://doc.qt.io/qt-6/windows-deployment.html) to copy Qt-related dependencies required to run the application:
 
 ```bat
-"%ProgramFiles(x86)%\NSIS\makensis.exe" /DMACHINE=x86 taiga\setup\Taiga.nsi
+%QTDIR%/bin/windeployqt.exe --release bin/RelWithDebInfo/Taiga.exe
 ```
