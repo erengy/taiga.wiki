@@ -12,7 +12,7 @@ Dependencies:
 
 Download [Visual Studio 2022](https://visualstudio.microsoft.com/downloads/) to install the latest MSVC compiler and Windows 11 SDK.
 
-Install Qt using the [official installer](https://www.qt.io/download-dev) (requires an account) or [aqt](https://github.com/miurahr/aqtinstall). Make sure `%QTDIR%` environment variable points to your installation.
+Install Qt using the [official installer](https://www.qt.io/download-dev) (requires an account) or [aqt](https://github.com/miurahr/aqtinstall). When using the official installer, be sure to manually include the `MSVC 2022 64-bit` binaries, as only the MinGW version is included by default. To ensure cmake can find the installation, you may add the location to your PATH, set the `%QTDIR%` environment variable, or pass it to cmake using the DCMAKE_PREFIX_PATH option. This must be be the msvc2022_64 directory and not the root of the QT installation.
 
 You also need `git` to be installed on your system and added to the `PATH` environment variable.
 
