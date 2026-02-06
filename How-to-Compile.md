@@ -6,7 +6,7 @@ Dependencies:
 
 - `CMake >= 3.21`
 - `MSVC >= 19` (or another compiler with C++23 support)
-- `Qt >= 6.8`
+- `Qt >= 6.9`
 
 ### Windows
 
